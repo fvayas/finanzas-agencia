@@ -9,9 +9,331 @@
   "jul",
   "ago",
   "sep",
-  "oct"
+  "oct",
+  "nov"
  ],
  "clientes": [
+  {
+   "cliente": "Speedy",
+   "estado": "activo",
+   "nota": "",
+   "fee": 2400,
+   "fee_inicial": 2400,
+   "con_iva": true,
+   "facturado_mes": 2760.0,
+   "retenido_mes": 324.0,
+   "a_cobrar_mes": 2436.0,
+   "ret_ir": 0.03,
+   "ret_iva": 0.7,
+   "cambios": {},
+   "cobrado_total": 13110.0,
+   "honorario_total": 12180.0,
+   "pauta_total": 0.0,
+   "puntual_total": 930.0,
+   "por_mes": {
+    "ene": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "feb": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "mar": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "abr": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "may": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "jun": {
+     "honorario": 2436.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 2436.0
+    },
+    "jul": {
+     "honorario": 2436.0,
+     "pauta": 0.0,
+     "puntual": 930.0,
+     "cobrado": 3366.0
+    },
+    "ago": {
+     "honorario": 2436.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 2436.0
+    },
+    "sep": {
+     "honorario": 2436.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 2436.0
+    },
+    "oct": {
+     "honorario": 2436.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 2436.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    }
+   },
+   "pendiente": 2436.0,
+   "cobro": "1 mes",
+   "cubierto_hasta": 9,
+   "cobro_fuente": "mensualidades cobradas frente a las devengadas",
+   "cobro_nota": "",
+   "atraso_meses": 1.0,
+   "ficha_mes": {
+    "ene": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": 2436.0
+    },
+    "feb": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": 2436.0
+    },
+    "mar": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": 2436.0
+    },
+    "abr": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": 2436.0
+    },
+    "may": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": 2436.0
+    },
+    "jun": {
+     "movs": [
+      {
+       "mes": "jun",
+       "fecha": "01/06/2026",
+       "desc": "DEPOSITO DE CHQUE 1 DE SPEEDY",
+       "importe": 2436.0,
+       "tipo": "honorario",
+       "honorario": 2436.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 2436.0,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [],
+     "esperado": 2436.0
+    },
+    "jul": {
+     "movs": [
+      {
+       "mes": "jul",
+       "fecha": "03/07/2026",
+       "desc": "PAGO SPEEDY PRODUCCION AUDIOVISUAL Y ACTORES",
+       "importe": 930.0,
+       "tipo": "puntual",
+       "honorario": 0.0,
+       "pauta": 0.0,
+       "puntual": 930.0,
+       "esperado": 2436.0,
+       "desvio": null
+      },
+      {
+       "mes": "jul",
+       "fecha": "03/07/2026",
+       "desc": "PAGO FEE MENSUAL SPEEDY",
+       "importe": 2436.0,
+       "tipo": "honorario",
+       "honorario": 2436.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 2436.0,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [
+      "incluye un trabajo puntual facturado aparte del fee"
+     ],
+     "esperado": 2436.0
+    },
+    "ago": {
+     "movs": [
+      {
+       "mes": "ago",
+       "fecha": "21/08/2026",
+       "desc": "PAGO SPEEDY",
+       "importe": 2436.0,
+       "tipo": "honorario",
+       "honorario": 2436.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 2436.0,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [],
+     "esperado": 2436.0
+    },
+    "sep": {
+     "movs": [
+      {
+       "mes": "sep",
+       "fecha": "22/09/2026",
+       "desc": "PAGO SPEEDY",
+       "importe": 2436.0,
+       "tipo": "honorario",
+       "honorario": 2436.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 2436.0,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [],
+     "esperado": 2436.0
+    },
+    "oct": {
+     "movs": [
+      {
+       "mes": "oct",
+       "fecha": "27/10/2026",
+       "desc": "PAGO SPEEDY",
+       "importe": 2436.0,
+       "tipo": "honorario",
+       "honorario": 2436.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 2436.0,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [],
+     "esperado": 2436.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 2436.0
+    }
+   },
+   "meses_activo": 5,
+   "primer_mes": "jun",
+   "ultimo_mes": "oct",
+   "cuadra": true,
+   "desvios": [],
+   "dobles": [],
+   "inferido": "",
+   "detalle": [
+    {
+     "mes": "jun",
+     "fecha": "01/06/2026",
+     "desc": "DEPOSITO DE CHQUE 1 DE SPEEDY",
+     "importe": 2436.0,
+     "tipo": "honorario",
+     "honorario": 2436.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 2436.0,
+     "desvio": 0.0
+    },
+    {
+     "mes": "jul",
+     "fecha": "03/07/2026",
+     "desc": "PAGO SPEEDY PRODUCCION AUDIOVISUAL Y ACTORES",
+     "importe": 930.0,
+     "tipo": "puntual",
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 930.0,
+     "esperado": 2436.0,
+     "desvio": null
+    },
+    {
+     "mes": "jul",
+     "fecha": "03/07/2026",
+     "desc": "PAGO FEE MENSUAL SPEEDY",
+     "importe": 2436.0,
+     "tipo": "honorario",
+     "honorario": 2436.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 2436.0,
+     "desvio": 0.0
+    },
+    {
+     "mes": "ago",
+     "fecha": "21/08/2026",
+     "desc": "PAGO SPEEDY",
+     "importe": 2436.0,
+     "tipo": "honorario",
+     "honorario": 2436.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 2436.0,
+     "desvio": 0.0
+    },
+    {
+     "mes": "sep",
+     "fecha": "22/09/2026",
+     "desc": "PAGO SPEEDY",
+     "importe": 2436.0,
+     "tipo": "honorario",
+     "honorario": 2436.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 2436.0,
+     "desvio": 0.0
+    },
+    {
+     "mes": "oct",
+     "fecha": "27/10/2026",
+     "desc": "PAGO SPEEDY",
+     "importe": 2436.0,
+     "tipo": "honorario",
+     "honorario": 2436.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 2436.0,
+     "desvio": 0.0
+    }
+   ]
+  },
   {
    "cliente": "Healthy Girl",
    "estado": "activo",
@@ -91,6 +413,12 @@
      "pauta": 661.0,
      "puntual": 0.0,
      "cobrado": 1351.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -98,7 +426,7 @@
    "cubierto_hasta": 11,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": -2.0,
+   "atraso_meses": -1.0,
    "ficha_mes": {
     "ene": {
      "movs": [],
@@ -299,6 +627,13 @@
       "el giro trae pauta del cliente, que no es facturación"
      ],
      "esperado": 690.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 690.0
     }
    },
    "meses_activo": 8,
@@ -441,291 +776,6 @@
    ]
   },
   {
-   "cliente": "Speedy",
-   "estado": "activo",
-   "nota": "",
-   "fee": 2400,
-   "fee_inicial": 2400,
-   "con_iva": true,
-   "facturado_mes": 2760.0,
-   "retenido_mes": 324.0,
-   "a_cobrar_mes": 2436.0,
-   "ret_ir": 0.03,
-   "ret_iva": 0.7,
-   "cambios": {},
-   "cobrado_total": 10674.0,
-   "honorario_total": 9744.0,
-   "pauta_total": 0.0,
-   "puntual_total": 930.0,
-   "por_mes": {
-    "ene": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "feb": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "mar": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "abr": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "may": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "jun": {
-     "honorario": 2436.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 2436.0
-    },
-    "jul": {
-     "honorario": 2436.0,
-     "pauta": 0.0,
-     "puntual": 930.0,
-     "cobrado": 3366.0
-    },
-    "ago": {
-     "honorario": 2436.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 2436.0
-    },
-    "sep": {
-     "honorario": 2436.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 2436.0
-    },
-    "oct": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    }
-   },
-   "pendiente": 2436.0,
-   "cobro": "1 mes",
-   "cubierto_hasta": 8,
-   "cobro_fuente": "mensualidades cobradas frente a las devengadas",
-   "cobro_nota": "",
-   "atraso_meses": 1.0,
-   "ficha_mes": {
-    "ene": {
-     "movs": [],
-     "razones": [
-      "todavía no era cliente"
-     ],
-     "esperado": 2436.0
-    },
-    "feb": {
-     "movs": [],
-     "razones": [
-      "todavía no era cliente"
-     ],
-     "esperado": 2436.0
-    },
-    "mar": {
-     "movs": [],
-     "razones": [
-      "todavía no era cliente"
-     ],
-     "esperado": 2436.0
-    },
-    "abr": {
-     "movs": [],
-     "razones": [
-      "todavía no era cliente"
-     ],
-     "esperado": 2436.0
-    },
-    "may": {
-     "movs": [],
-     "razones": [
-      "todavía no era cliente"
-     ],
-     "esperado": 2436.0
-    },
-    "jun": {
-     "movs": [
-      {
-       "mes": "jun",
-       "fecha": "01/06/2026",
-       "desc": "DEPOSITO DE CHQUE 1 DE SPEEDY",
-       "importe": 2436.0,
-       "tipo": "honorario",
-       "honorario": 2436.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 2436.0,
-       "desvio": 0.0
-      }
-     ],
-     "razones": [],
-     "esperado": 2436.0
-    },
-    "jul": {
-     "movs": [
-      {
-       "mes": "jul",
-       "fecha": "03/07/2026",
-       "desc": "PAGO SPEEDY PRODUCCION AUDIOVISUAL Y ACTORES",
-       "importe": 930.0,
-       "tipo": "puntual",
-       "honorario": 0.0,
-       "pauta": 0.0,
-       "puntual": 930.0,
-       "esperado": 2436.0,
-       "desvio": null
-      },
-      {
-       "mes": "jul",
-       "fecha": "03/07/2026",
-       "desc": "PAGO FEE MENSUAL SPEEDY",
-       "importe": 2436.0,
-       "tipo": "honorario",
-       "honorario": 2436.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 2436.0,
-       "desvio": 0.0
-      }
-     ],
-     "razones": [
-      "incluye un trabajo puntual facturado aparte del fee"
-     ],
-     "esperado": 2436.0
-    },
-    "ago": {
-     "movs": [
-      {
-       "mes": "ago",
-       "fecha": "21/08/2026",
-       "desc": "PAGO SPEEDY",
-       "importe": 2436.0,
-       "tipo": "honorario",
-       "honorario": 2436.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 2436.0,
-       "desvio": 0.0
-      }
-     ],
-     "razones": [],
-     "esperado": 2436.0
-    },
-    "sep": {
-     "movs": [
-      {
-       "mes": "sep",
-       "fecha": "22/09/2026",
-       "desc": "PAGO SPEEDY",
-       "importe": 2436.0,
-       "tipo": "honorario",
-       "honorario": 2436.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 2436.0,
-       "desvio": 0.0
-      }
-     ],
-     "razones": [],
-     "esperado": 2436.0
-    },
-    "oct": {
-     "movs": [],
-     "razones": [
-      "dejó de cobrarse a partir de aquí"
-     ],
-     "esperado": 2436.0
-    }
-   },
-   "meses_activo": 4,
-   "primer_mes": "jun",
-   "ultimo_mes": "sep",
-   "cuadra": true,
-   "desvios": [],
-   "dobles": [],
-   "inferido": "",
-   "detalle": [
-    {
-     "mes": "jun",
-     "fecha": "01/06/2026",
-     "desc": "DEPOSITO DE CHQUE 1 DE SPEEDY",
-     "importe": 2436.0,
-     "tipo": "honorario",
-     "honorario": 2436.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 2436.0,
-     "desvio": 0.0
-    },
-    {
-     "mes": "jul",
-     "fecha": "03/07/2026",
-     "desc": "PAGO SPEEDY PRODUCCION AUDIOVISUAL Y ACTORES",
-     "importe": 930.0,
-     "tipo": "puntual",
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 930.0,
-     "esperado": 2436.0,
-     "desvio": null
-    },
-    {
-     "mes": "jul",
-     "fecha": "03/07/2026",
-     "desc": "PAGO FEE MENSUAL SPEEDY",
-     "importe": 2436.0,
-     "tipo": "honorario",
-     "honorario": 2436.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 2436.0,
-     "desvio": 0.0
-    },
-    {
-     "mes": "ago",
-     "fecha": "21/08/2026",
-     "desc": "PAGO SPEEDY",
-     "importe": 2436.0,
-     "tipo": "honorario",
-     "honorario": 2436.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 2436.0,
-     "desvio": 0.0
-    },
-    {
-     "mes": "sep",
-     "fecha": "22/09/2026",
-     "desc": "PAGO SPEEDY",
-     "importe": 2436.0,
-     "tipo": "honorario",
-     "honorario": 2436.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 2436.0,
-     "desvio": 0.0
-    }
-   ]
-  },
-  {
    "cliente": "Pladeco",
    "estado": "activo",
    "nota": "",
@@ -804,14 +854,20 @@
      "pauta": 640.0,
      "puntual": 0.0,
      "cobrado": 1040.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
-   "pendiente": 0.0,
-   "cobro": "al día",
+   "pendiente": 400.0,
+   "cobro": "1 mes",
    "cubierto_hasta": 9,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": 0.2,
+   "atraso_meses": 1.2,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -1102,6 +1158,13 @@
      ],
      "razones": [
       "el giro trae pauta del cliente, que no es facturación"
+     ],
+     "esperado": 400.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
      ],
      "esperado": 400.0
     }
@@ -1409,14 +1472,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 900.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
-   "cobro": "adelantado",
+   "cobro": "al día",
    "cubierto_hasta": 10,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": -1.2,
+   "atraso_meses": -0.2,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -1639,6 +1708,13 @@
       }
      ],
      "razones": [],
+     "esperado": 900.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 900.0
     }
    },
@@ -1892,6 +1968,12 @@
      "pauta": 0.0,
      "puntual": 103.5,
      "cobrado": 1023.5
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -1899,7 +1981,7 @@
    "cubierto_hasta": 11,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": -2.0,
+   "atraso_meses": -1.0,
    "ficha_mes": {
     "ene": {
      "movs": [],
@@ -2083,6 +2165,13 @@
      ],
      "razones": [
       "incluye un trabajo puntual facturado aparte del fee"
+     ],
+     "esperado": 920.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
      ],
      "esperado": 920.0
     }
@@ -2296,14 +2385,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 721.23
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
-   "pendiente": 0.0,
-   "cobro": "al día",
+   "pendiente": 721.23,
+   "cobro": "1 mes",
    "cubierto_hasta": 9,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": 0.2,
+   "atraso_meses": 1.2,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -2530,6 +2625,13 @@
       }
      ],
      "razones": [],
+     "esperado": 721.23
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 721.23
     }
    },
@@ -2783,14 +2885,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 700.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
-   "cobro": "adelantado",
+   "cobro": "al día",
    "cubierto_hasta": 10,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": -0.7,
+   "atraso_meses": 0.3,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -2975,6 +3083,13 @@
       }
      ],
      "razones": [],
+     "esperado": 700.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 700.0
     }
    },
@@ -3190,14 +3305,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 548.1
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
-   "pendiente": 0.0,
-   "cobro": "al día",
+   "pendiente": 558.25,
+   "cobro": "1 mes",
    "cubierto_hasta": 9,
    "cobro_fuente": "periodo declarado en el último cobro; ojo, algún cobro anterior no declara mes",
    "cobro_nota": "",
-   "atraso_meses": -0.0,
+   "atraso_meses": 1.0,
    "ficha_mes": {
     "ene": {
      "movs": [],
@@ -3381,6 +3502,13 @@
       }
      ],
      "razones": [],
+     "esperado": 558.25
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 558.25
     }
    },
@@ -3598,6 +3726,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 450.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -3605,7 +3739,7 @@
    "cubierto_hasta": 11,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": -1.8,
+   "atraso_meses": -0.8,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -3821,6 +3955,13 @@
       }
      ],
      "razones": [],
+     "esperado": 450.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 450.0
     }
    },
@@ -4062,14 +4203,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 517.5
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
-   "pendiente": 0.0,
-   "cobro": "al día",
+   "pendiente": 517.5,
+   "cobro": "1 mes",
    "cubierto_hasta": 9,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": 0.0,
+   "atraso_meses": 1.0,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -4238,6 +4385,13 @@
       }
      ],
      "razones": [],
+     "esperado": 517.5
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 517.5
     }
    },
@@ -4438,14 +4592,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
-   "pendiente": 500.0,
-   "cobro": "1 mes",
+   "pendiente": 1000.0,
+   "cobro": "2 meses",
    "cubierto_hasta": 8,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": 1.3,
+   "atraso_meses": 2.3,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -4632,6 +4792,13 @@
       "dejó de cobrarse a partir de aquí"
      ],
      "esperado": 500.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 500.0
     }
    },
    "meses_activo": 9,
@@ -4765,6 +4932,410 @@
    ]
   },
   {
+   "cliente": "Plasticaucho",
+   "estado": "activo",
+   "nota": "",
+   "fee": 350,
+   "fee_inicial": 350,
+   "con_iva": true,
+   "facturado_mes": 402.5,
+   "retenido_mes": 63.0,
+   "a_cobrar_mes": 339.5,
+   "ret_ir": 0.03,
+   "ret_iva": 1.0,
+   "cambios": {},
+   "cobrado_total": 3414.5,
+   "honorario_total": 3414.5,
+   "pauta_total": 0.0,
+   "puntual_total": 0.0,
+   "por_mes": {
+    "ene": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "feb": {
+     "honorario": 700.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 700.0
+    },
+    "mar": {
+     "honorario": 339.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 339.0
+    },
+    "abr": {
+     "honorario": 340.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 340.0
+    },
+    "may": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "jun": {
+     "honorario": 679.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 679.0
+    },
+    "jul": {
+     "honorario": 339.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 339.0
+    },
+    "ago": {
+     "honorario": 339.5,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 339.5
+    },
+    "sep": {
+     "honorario": 339.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 339.0
+    },
+    "oct": {
+     "honorario": 339.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 339.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    }
+   },
+   "pendiente": 0.0,
+   "cobro": "al día",
+   "cubierto_hasta": 10,
+   "cobro_fuente": "mensualidades cobradas frente a las devengadas",
+   "cobro_nota": "",
+   "atraso_meses": -0.1,
+   "ficha_mes": {
+    "ene": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": 339.5
+    },
+    "feb": {
+     "movs": [
+      {
+       "mes": "feb",
+       "fecha": "06/02/2026",
+       "desc": "PLASTICAUCHO ENERO",
+       "importe": 350.0,
+       "tipo": "honorario",
+       "honorario": 350.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 339.5,
+       "desvio": 10.5
+      },
+      {
+       "mes": "feb",
+       "fecha": "20/02/2026",
+       "desc": "PLASTICAUCHO FEBRERO",
+       "importe": 350.0,
+       "tipo": "honorario",
+       "honorario": 350.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 339.5,
+       "desvio": 10.5
+      }
+     ],
+     "razones": [
+      "llegó en 2 giros distintos"
+     ],
+     "esperado": 339.5
+    },
+    "mar": {
+     "movs": [
+      {
+       "mes": "mar",
+       "fecha": "23/03/2026",
+       "desc": "PLASTICAUCHO MARZO",
+       "importe": 339.0,
+       "tipo": "honorario",
+       "honorario": 339.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 339.5,
+       "desvio": -0.5
+      }
+     ],
+     "razones": [],
+     "esperado": 339.5
+    },
+    "abr": {
+     "movs": [
+      {
+       "mes": "abr",
+       "fecha": "24/04/2026",
+       "desc": "PAGO PLASTICAUCHO ABRIL",
+       "importe": 340.0,
+       "tipo": "honorario",
+       "honorario": 340.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 339.5,
+       "desvio": 0.5
+      }
+     ],
+     "razones": [],
+     "esperado": 339.5
+    },
+    "may": {
+     "movs": [],
+     "razones": [
+      "no hubo cobro este mes; se regularizó en otro"
+     ],
+     "esperado": 339.5
+    },
+    "jun": {
+     "movs": [
+      {
+       "mes": "jun",
+       "fecha": "29/06/2026",
+       "desc": "PAGO PLASTICAUCHO MAYO Y JUNIO",
+       "importe": 679.0,
+       "tipo": "honorario",
+       "honorario": 679.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 339.5,
+       "desvio": 339.5
+      }
+     ],
+     "razones": [
+      "cobró 2 mensualidades en el mismo mes"
+     ],
+     "esperado": 339.5
+    },
+    "jul": {
+     "movs": [
+      {
+       "mes": "jul",
+       "fecha": "24/07/2026",
+       "desc": "PAGO PLASTICAUCHO JULIO",
+       "importe": 339.0,
+       "tipo": "honorario",
+       "honorario": 339.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 339.5,
+       "desvio": -0.5
+      }
+     ],
+     "razones": [],
+     "esperado": 339.5
+    },
+    "ago": {
+     "movs": [
+      {
+       "mes": "ago",
+       "fecha": "21/08/2026",
+       "desc": "PAGO PLASTICAUCHO AGOSTO",
+       "importe": 339.5,
+       "tipo": "honorario",
+       "honorario": 339.5,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 339.5,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [],
+     "esperado": 339.5
+    },
+    "sep": {
+     "movs": [
+      {
+       "mes": "sep",
+       "fecha": "24/09/2026",
+       "desc": "PAGO PLASTICAUCHO",
+       "importe": 339.0,
+       "tipo": "honorario",
+       "honorario": 339.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 339.5,
+       "desvio": -0.5
+      }
+     ],
+     "razones": [],
+     "esperado": 339.5
+    },
+    "oct": {
+     "movs": [
+      {
+       "mes": "oct",
+       "fecha": "26/10/2026",
+       "desc": "PAGO PLASTICAUCHO",
+       "importe": 339.0,
+       "tipo": "honorario",
+       "honorario": 339.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 339.5,
+       "desvio": -0.5
+      }
+     ],
+     "razones": [],
+     "esperado": 339.5
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 339.5
+    }
+   },
+   "meses_activo": 8,
+   "primer_mes": "feb",
+   "ultimo_mes": "oct",
+   "cuadra": false,
+   "desvios": [
+    {
+     "mes": "feb",
+     "dif": 360.5,
+     "esperado": 339.5,
+     "real": 700.0
+    }
+   ],
+   "dobles": [
+    {
+     "mes": "jun",
+     "n": 2
+    }
+   ],
+   "inferido": "",
+   "detalle": [
+    {
+     "mes": "feb",
+     "fecha": "06/02/2026",
+     "desc": "PLASTICAUCHO ENERO",
+     "importe": 350.0,
+     "tipo": "honorario",
+     "honorario": 350.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 339.5,
+     "desvio": 10.5
+    },
+    {
+     "mes": "feb",
+     "fecha": "20/02/2026",
+     "desc": "PLASTICAUCHO FEBRERO",
+     "importe": 350.0,
+     "tipo": "honorario",
+     "honorario": 350.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 339.5,
+     "desvio": 10.5
+    },
+    {
+     "mes": "mar",
+     "fecha": "23/03/2026",
+     "desc": "PLASTICAUCHO MARZO",
+     "importe": 339.0,
+     "tipo": "honorario",
+     "honorario": 339.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 339.5,
+     "desvio": -0.5
+    },
+    {
+     "mes": "abr",
+     "fecha": "24/04/2026",
+     "desc": "PAGO PLASTICAUCHO ABRIL",
+     "importe": 340.0,
+     "tipo": "honorario",
+     "honorario": 340.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 339.5,
+     "desvio": 0.5
+    },
+    {
+     "mes": "jun",
+     "fecha": "29/06/2026",
+     "desc": "PAGO PLASTICAUCHO MAYO Y JUNIO",
+     "importe": 679.0,
+     "tipo": "honorario",
+     "honorario": 679.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 339.5,
+     "desvio": 339.5
+    },
+    {
+     "mes": "jul",
+     "fecha": "24/07/2026",
+     "desc": "PAGO PLASTICAUCHO JULIO",
+     "importe": 339.0,
+     "tipo": "honorario",
+     "honorario": 339.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 339.5,
+     "desvio": -0.5
+    },
+    {
+     "mes": "ago",
+     "fecha": "21/08/2026",
+     "desc": "PAGO PLASTICAUCHO AGOSTO",
+     "importe": 339.5,
+     "tipo": "honorario",
+     "honorario": 339.5,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 339.5,
+     "desvio": 0.0
+    },
+    {
+     "mes": "sep",
+     "fecha": "24/09/2026",
+     "desc": "PAGO PLASTICAUCHO",
+     "importe": 339.0,
+     "tipo": "honorario",
+     "honorario": 339.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 339.5,
+     "desvio": -0.5
+    },
+    {
+     "mes": "oct",
+     "fecha": "26/10/2026",
+     "desc": "PAGO PLASTICAUCHO",
+     "importe": 339.0,
+     "tipo": "honorario",
+     "honorario": 339.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 339.5,
+     "desvio": -0.5
+    }
+   ]
+  },
+  {
    "cliente": "Onco Ambato",
    "estado": "activo",
    "nota": "",
@@ -4841,14 +5412,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 340.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
-   "pendiente": 0.0,
-   "cobro": "al día",
+   "pendiente": 345.0,
+   "cobro": "1 mes",
    "cubierto_hasta": 9,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": 0.4,
+   "atraso_meses": 1.4,
    "ficha_mes": {
     "ene": {
      "movs": [],
@@ -5034,6 +5611,13 @@
       }
      ],
      "razones": [],
+     "esperado": 345.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 345.0
     }
    },
@@ -5257,6 +5841,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 300.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -5264,7 +5854,7 @@
    "cubierto_hasta": 12,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": -3.0,
+   "atraso_meses": -2.0,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -5446,6 +6036,13 @@
       }
      ],
      "razones": [],
+     "esperado": 300.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 300.0
     }
    },
@@ -5661,14 +6258,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 650.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
-   "pendiente": 650.0,
-   "cobro": "1 mes",
+   "pendiente": 1300.0,
+   "cobro": "2 meses",
    "cubierto_hasta": 8,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": 1.0,
+   "atraso_meses": 2.0,
    "ficha_mes": {
     "ene": {
      "movs": [],
@@ -5797,6 +6400,13 @@
      ],
      "razones": [],
      "esperado": 650.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 650.0
     }
    },
    "meses_activo": 4,
@@ -5875,667 +6485,6 @@
    ]
   },
   {
-   "cliente": "Plasticaucho",
-   "estado": "activo",
-   "nota": "",
-   "fee": 350,
-   "fee_inicial": 350,
-   "con_iva": true,
-   "facturado_mes": 402.5,
-   "retenido_mes": 63.0,
-   "a_cobrar_mes": 339.5,
-   "ret_ir": 0.03,
-   "ret_iva": 1.0,
-   "cambios": {},
-   "cobrado_total": 3075.5,
-   "honorario_total": 3075.5,
-   "pauta_total": 0.0,
-   "puntual_total": 0.0,
-   "por_mes": {
-    "ene": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "feb": {
-     "honorario": 700.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 700.0
-    },
-    "mar": {
-     "honorario": 339.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 339.0
-    },
-    "abr": {
-     "honorario": 340.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 340.0
-    },
-    "may": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "jun": {
-     "honorario": 679.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 679.0
-    },
-    "jul": {
-     "honorario": 339.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 339.0
-    },
-    "ago": {
-     "honorario": 339.5,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 339.5
-    },
-    "sep": {
-     "honorario": 339.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 339.0
-    },
-    "oct": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    }
-   },
-   "pendiente": 0.0,
-   "cobro": "al día",
-   "cubierto_hasta": 9,
-   "cobro_fuente": "mensualidades cobradas frente a las devengadas",
-   "cobro_nota": "",
-   "atraso_meses": -0.1,
-   "ficha_mes": {
-    "ene": {
-     "movs": [],
-     "razones": [
-      "todavía no era cliente"
-     ],
-     "esperado": 339.5
-    },
-    "feb": {
-     "movs": [
-      {
-       "mes": "feb",
-       "fecha": "06/02/2026",
-       "desc": "PLASTICAUCHO ENERO",
-       "importe": 350.0,
-       "tipo": "honorario",
-       "honorario": 350.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 339.5,
-       "desvio": 10.5
-      },
-      {
-       "mes": "feb",
-       "fecha": "20/02/2026",
-       "desc": "PLASTICAUCHO FEBRERO",
-       "importe": 350.0,
-       "tipo": "honorario",
-       "honorario": 350.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 339.5,
-       "desvio": 10.5
-      }
-     ],
-     "razones": [
-      "llegó en 2 giros distintos"
-     ],
-     "esperado": 339.5
-    },
-    "mar": {
-     "movs": [
-      {
-       "mes": "mar",
-       "fecha": "23/03/2026",
-       "desc": "PLASTICAUCHO MARZO",
-       "importe": 339.0,
-       "tipo": "honorario",
-       "honorario": 339.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 339.5,
-       "desvio": -0.5
-      }
-     ],
-     "razones": [],
-     "esperado": 339.5
-    },
-    "abr": {
-     "movs": [
-      {
-       "mes": "abr",
-       "fecha": "24/04/2026",
-       "desc": "PAGO PLASTICAUCHO ABRIL",
-       "importe": 340.0,
-       "tipo": "honorario",
-       "honorario": 340.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 339.5,
-       "desvio": 0.5
-      }
-     ],
-     "razones": [],
-     "esperado": 339.5
-    },
-    "may": {
-     "movs": [],
-     "razones": [
-      "no hubo cobro este mes; se regularizó en otro"
-     ],
-     "esperado": 339.5
-    },
-    "jun": {
-     "movs": [
-      {
-       "mes": "jun",
-       "fecha": "29/06/2026",
-       "desc": "PAGO PLASTICAUCHO MAYO Y JUNIO",
-       "importe": 679.0,
-       "tipo": "honorario",
-       "honorario": 679.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 339.5,
-       "desvio": 339.5
-      }
-     ],
-     "razones": [
-      "cobró 2 mensualidades en el mismo mes"
-     ],
-     "esperado": 339.5
-    },
-    "jul": {
-     "movs": [
-      {
-       "mes": "jul",
-       "fecha": "24/07/2026",
-       "desc": "PAGO PLASTICAUCHO JULIO",
-       "importe": 339.0,
-       "tipo": "honorario",
-       "honorario": 339.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 339.5,
-       "desvio": -0.5
-      }
-     ],
-     "razones": [],
-     "esperado": 339.5
-    },
-    "ago": {
-     "movs": [
-      {
-       "mes": "ago",
-       "fecha": "21/08/2026",
-       "desc": "PAGO PLASTICAUCHO AGOSTO",
-       "importe": 339.5,
-       "tipo": "honorario",
-       "honorario": 339.5,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 339.5,
-       "desvio": 0.0
-      }
-     ],
-     "razones": [],
-     "esperado": 339.5
-    },
-    "sep": {
-     "movs": [
-      {
-       "mes": "sep",
-       "fecha": "24/09/2026",
-       "desc": "PAGO PLASTICAUCHO",
-       "importe": 339.0,
-       "tipo": "honorario",
-       "honorario": 339.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 339.5,
-       "desvio": -0.5
-      }
-     ],
-     "razones": [],
-     "esperado": 339.5
-    },
-    "oct": {
-     "movs": [],
-     "razones": [
-      "dejó de cobrarse a partir de aquí"
-     ],
-     "esperado": 339.5
-    }
-   },
-   "meses_activo": 7,
-   "primer_mes": "feb",
-   "ultimo_mes": "sep",
-   "cuadra": false,
-   "desvios": [
-    {
-     "mes": "feb",
-     "dif": 360.5,
-     "esperado": 339.5,
-     "real": 700.0
-    }
-   ],
-   "dobles": [
-    {
-     "mes": "jun",
-     "n": 2
-    }
-   ],
-   "inferido": "",
-   "detalle": [
-    {
-     "mes": "feb",
-     "fecha": "06/02/2026",
-     "desc": "PLASTICAUCHO ENERO",
-     "importe": 350.0,
-     "tipo": "honorario",
-     "honorario": 350.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 339.5,
-     "desvio": 10.5
-    },
-    {
-     "mes": "feb",
-     "fecha": "20/02/2026",
-     "desc": "PLASTICAUCHO FEBRERO",
-     "importe": 350.0,
-     "tipo": "honorario",
-     "honorario": 350.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 339.5,
-     "desvio": 10.5
-    },
-    {
-     "mes": "mar",
-     "fecha": "23/03/2026",
-     "desc": "PLASTICAUCHO MARZO",
-     "importe": 339.0,
-     "tipo": "honorario",
-     "honorario": 339.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 339.5,
-     "desvio": -0.5
-    },
-    {
-     "mes": "abr",
-     "fecha": "24/04/2026",
-     "desc": "PAGO PLASTICAUCHO ABRIL",
-     "importe": 340.0,
-     "tipo": "honorario",
-     "honorario": 340.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 339.5,
-     "desvio": 0.5
-    },
-    {
-     "mes": "jun",
-     "fecha": "29/06/2026",
-     "desc": "PAGO PLASTICAUCHO MAYO Y JUNIO",
-     "importe": 679.0,
-     "tipo": "honorario",
-     "honorario": 679.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 339.5,
-     "desvio": 339.5
-    },
-    {
-     "mes": "jul",
-     "fecha": "24/07/2026",
-     "desc": "PAGO PLASTICAUCHO JULIO",
-     "importe": 339.0,
-     "tipo": "honorario",
-     "honorario": 339.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 339.5,
-     "desvio": -0.5
-    },
-    {
-     "mes": "ago",
-     "fecha": "21/08/2026",
-     "desc": "PAGO PLASTICAUCHO AGOSTO",
-     "importe": 339.5,
-     "tipo": "honorario",
-     "honorario": 339.5,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 339.5,
-     "desvio": 0.0
-    },
-    {
-     "mes": "sep",
-     "fecha": "24/09/2026",
-     "desc": "PAGO PLASTICAUCHO",
-     "importe": 339.0,
-     "tipo": "honorario",
-     "honorario": 339.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 339.5,
-     "desvio": -0.5
-    }
-   ]
-  },
-  {
-   "cliente": "APC",
-   "estado": "activo",
-   "nota": "",
-   "fee": 500,
-   "fee_inicial": 500,
-   "con_iva": true,
-   "facturado_mes": 575.0,
-   "retenido_mes": 0.0,
-   "a_cobrar_mes": 575.0,
-   "ret_ir": 0,
-   "ret_iva": 0,
-   "cambios": {},
-   "cobrado_total": 2925.0,
-   "honorario_total": 2300.0,
-   "pauta_total": 625.0,
-   "puntual_total": 0.0,
-   "por_mes": {
-    "ene": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "feb": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "mar": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "abr": {
-     "honorario": 575.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 575.0
-    },
-    "may": {
-     "honorario": 575.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 575.0
-    },
-    "jun": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "jul": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    },
-    "ago": {
-     "honorario": 1150.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 1150.0
-    },
-    "sep": {
-     "honorario": 0.0,
-     "pauta": 625.0,
-     "puntual": 0.0,
-     "cobrado": 625.0
-    },
-    "oct": {
-     "honorario": 0.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "cobrado": 0.0
-    }
-   },
-   "pendiente": 1150.0,
-   "cobro": "2 meses",
-   "cubierto_hasta": 7,
-   "cobro_fuente": "periodo declarado en el último cobro; ojo, algún cobro anterior no declara mes",
-   "cobro_nota": "lecturas distintas: el último cobro declara hasta julio, pero el conteo de mensualidades da 0 mes(es) de atraso",
-   "atraso_meses": 0.0,
-   "ficha_mes": {
-    "ene": {
-     "movs": [],
-     "razones": [
-      "todavía no era cliente"
-     ],
-     "esperado": 575.0
-    },
-    "feb": {
-     "movs": [],
-     "razones": [
-      "todavía no era cliente"
-     ],
-     "esperado": 575.0
-    },
-    "mar": {
-     "movs": [],
-     "razones": [
-      "todavía no era cliente"
-     ],
-     "esperado": 575.0
-    },
-    "abr": {
-     "movs": [
-      {
-       "mes": "abr",
-       "fecha": "16/04/2026",
-       "desc": "PAGO APC",
-       "importe": 575.0,
-       "tipo": "honorario",
-       "honorario": 575.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 575.0,
-       "desvio": 0.0
-      }
-     ],
-     "razones": [],
-     "esperado": 575.0
-    },
-    "may": {
-     "movs": [
-      {
-       "mes": "may",
-       "fecha": "27/05/2026",
-       "desc": "PAGO APC",
-       "importe": 575.0,
-       "tipo": "honorario",
-       "honorario": 575.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 575.0,
-       "desvio": 0.0
-      }
-     ],
-     "razones": [],
-     "esperado": 575.0
-    },
-    "jun": {
-     "movs": [],
-     "razones": [
-      "no hubo cobro este mes; se regularizó en otro"
-     ],
-     "esperado": 575.0
-    },
-    "jul": {
-     "movs": [],
-     "razones": [
-      "no hubo cobro este mes; se regularizó en otro"
-     ],
-     "esperado": 575.0
-    },
-    "ago": {
-     "movs": [
-      {
-       "mes": "ago",
-       "fecha": "07/08/2026",
-       "desc": "PAGO APC JUNIO",
-       "importe": 575.0,
-       "tipo": "honorario",
-       "honorario": 575.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 575.0,
-       "desvio": 0.0
-      },
-      {
-       "mes": "ago",
-       "fecha": "21/08/2026",
-       "desc": "PAGO APC JULIO",
-       "importe": 575.0,
-       "tipo": "honorario",
-       "honorario": 575.0,
-       "pauta": 0.0,
-       "puntual": 0.0,
-       "esperado": 575.0,
-       "desvio": 0.0
-      }
-     ],
-     "razones": [
-      "cobró 2 mensualidades en el mismo mes"
-     ],
-     "esperado": 575.0
-    },
-    "sep": {
-     "movs": [
-      {
-       "mes": "sep",
-       "fecha": "29/09/2026",
-       "desc": "PAGO APC Y PAUTA",
-       "importe": 625.0,
-       "tipo": "pauta",
-       "honorario": 0.0,
-       "pauta": 625.0,
-       "puntual": 0.0,
-       "esperado": 575.0,
-       "desvio": null
-      }
-     ],
-     "razones": [
-      "el giro trae pauta del cliente, que no es facturación",
-      "cobró por debajo de su tarifa"
-     ],
-     "esperado": 575.0
-    },
-    "oct": {
-     "movs": [],
-     "razones": [
-      "dejó de cobrarse a partir de aquí"
-     ],
-     "esperado": 575.0
-    }
-   },
-   "meses_activo": 4,
-   "primer_mes": "abr",
-   "ultimo_mes": "sep",
-   "cuadra": true,
-   "desvios": [],
-   "dobles": [
-    {
-     "mes": "ago",
-     "n": 2
-    }
-   ],
-   "inferido": "",
-   "detalle": [
-    {
-     "mes": "abr",
-     "fecha": "16/04/2026",
-     "desc": "PAGO APC",
-     "importe": 575.0,
-     "tipo": "honorario",
-     "honorario": 575.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 575.0,
-     "desvio": 0.0
-    },
-    {
-     "mes": "may",
-     "fecha": "27/05/2026",
-     "desc": "PAGO APC",
-     "importe": 575.0,
-     "tipo": "honorario",
-     "honorario": 575.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 575.0,
-     "desvio": 0.0
-    },
-    {
-     "mes": "ago",
-     "fecha": "07/08/2026",
-     "desc": "PAGO APC JUNIO",
-     "importe": 575.0,
-     "tipo": "honorario",
-     "honorario": 575.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 575.0,
-     "desvio": 0.0
-    },
-    {
-     "mes": "ago",
-     "fecha": "21/08/2026",
-     "desc": "PAGO APC JULIO",
-     "importe": 575.0,
-     "tipo": "honorario",
-     "honorario": 575.0,
-     "pauta": 0.0,
-     "puntual": 0.0,
-     "esperado": 575.0,
-     "desvio": 0.0
-    },
-    {
-     "mes": "sep",
-     "fecha": "29/09/2026",
-     "desc": "PAGO APC Y PAUTA",
-     "importe": 625.0,
-     "tipo": "pauta",
-     "honorario": 0.0,
-     "pauta": 625.0,
-     "puntual": 0.0,
-     "esperado": 575.0,
-     "desvio": null
-    }
-   ]
-  },
-  {
    "cliente": "Tartelier",
    "estado": "activo",
    "nota": "",
@@ -6548,8 +6497,8 @@
    "ret_ir": 0,
    "ret_iva": 0,
    "cambios": {},
-   "cobrado_total": 2760.0,
-   "honorario_total": 2760.0,
+   "cobrado_total": 3105.0,
+   "honorario_total": 3105.0,
    "pauta_total": 0.0,
    "puntual_total": 0.0,
    "por_mes": {
@@ -6612,11 +6561,17 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 345.0
+    },
+    "nov": {
+     "honorario": 345.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 345.0
     }
    },
    "pendiente": 0.0,
    "cobro": "al día",
-   "cubierto_hasta": 9,
+   "cubierto_hasta": 10,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
    "atraso_meses": 0.0,
@@ -6778,11 +6733,29 @@
      ],
      "razones": [],
      "esperado": 345.0
+    },
+    "nov": {
+     "movs": [
+      {
+       "mes": "nov",
+       "fecha": "04/11/2026",
+       "desc": "PAGO TARTELIER",
+       "importe": 345.0,
+       "tipo": "honorario",
+       "honorario": 345.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 345.0,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [],
+     "esperado": 345.0
     }
    },
-   "meses_activo": 8,
+   "meses_activo": 9,
    "primer_mes": "feb",
-   "ultimo_mes": "oct",
+   "ultimo_mes": "nov",
    "cuadra": true,
    "desvios": [],
    "dobles": [],
@@ -6883,6 +6856,18 @@
      "puntual": 0.0,
      "esperado": 345.0,
      "desvio": 0.0
+    },
+    {
+     "mes": "nov",
+     "fecha": "04/11/2026",
+     "desc": "PAGO TARTELIER",
+     "importe": 345.0,
+     "tipo": "honorario",
+     "honorario": 345.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 345.0,
+     "desvio": 0.0
     }
    ]
   },
@@ -6899,8 +6884,8 @@
    "ret_ir": 0,
    "ret_iva": 0,
    "cambios": {},
-   "cobrado_total": 2700.0,
-   "honorario_total": 2700.0,
+   "cobrado_total": 3000.0,
+   "honorario_total": 3000.0,
    "pauta_total": 0.0,
    "puntual_total": 0.0,
    "por_mes": {
@@ -6959,6 +6944,12 @@
      "cobrado": 300.0
     },
     "oct": {
+     "honorario": 300.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 300.0
+    },
+    "nov": {
      "honorario": 0.0,
      "pauta": 0.0,
      "puntual": 0.0,
@@ -6967,7 +6958,7 @@
    },
    "pendiente": 0.0,
    "cobro": "al día",
-   "cubierto_hasta": 9,
+   "cubierto_hasta": 10,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
    "atraso_meses": 0.0,
@@ -7135,6 +7126,24 @@
      "esperado": 300.0
     },
     "oct": {
+     "movs": [
+      {
+       "mes": "oct",
+       "fecha": "29/10/2026",
+       "desc": "PAGO CHIFLIDO",
+       "importe": 300.0,
+       "tipo": "honorario",
+       "honorario": 300.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 300.0,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [],
+     "esperado": 300.0
+    },
+    "nov": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -7142,9 +7151,9 @@
      "esperado": 300.0
     }
    },
-   "meses_activo": 9,
+   "meses_activo": 10,
    "primer_mes": "ene",
-   "ultimo_mes": "sep",
+   "ultimo_mes": "oct",
    "cuadra": true,
    "desvios": [],
    "dobles": [],
@@ -7257,6 +7266,324 @@
      "puntual": 0.0,
      "esperado": 300.0,
      "desvio": 0.0
+    },
+    {
+     "mes": "oct",
+     "fecha": "29/10/2026",
+     "desc": "PAGO CHIFLIDO",
+     "importe": 300.0,
+     "tipo": "honorario",
+     "honorario": 300.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 300.0,
+     "desvio": 0.0
+    }
+   ]
+  },
+  {
+   "cliente": "APC",
+   "estado": "activo",
+   "nota": "",
+   "fee": 500,
+   "fee_inicial": 500,
+   "con_iva": true,
+   "facturado_mes": 575.0,
+   "retenido_mes": 0.0,
+   "a_cobrar_mes": 575.0,
+   "ret_ir": 0,
+   "ret_iva": 0,
+   "cambios": {},
+   "cobrado_total": 2925.0,
+   "honorario_total": 2300.0,
+   "pauta_total": 625.0,
+   "puntual_total": 0.0,
+   "por_mes": {
+    "ene": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "feb": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "mar": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "abr": {
+     "honorario": 575.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 575.0
+    },
+    "may": {
+     "honorario": 575.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 575.0
+    },
+    "jun": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "jul": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "ago": {
+     "honorario": 1150.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 1150.0
+    },
+    "sep": {
+     "honorario": 0.0,
+     "pauta": 625.0,
+     "puntual": 0.0,
+     "cobrado": 625.0
+    },
+    "oct": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    }
+   },
+   "pendiente": 1725.0,
+   "cobro": "3 meses",
+   "cubierto_hasta": 7,
+   "cobro_fuente": "periodo declarado en el último cobro; ojo, algún cobro anterior no declara mes",
+   "cobro_nota": "lecturas distintas: el último cobro declara hasta julio, pero el conteo de mensualidades da 1 mes(es) de atraso",
+   "atraso_meses": 1.0,
+   "ficha_mes": {
+    "ene": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": 575.0
+    },
+    "feb": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": 575.0
+    },
+    "mar": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": 575.0
+    },
+    "abr": {
+     "movs": [
+      {
+       "mes": "abr",
+       "fecha": "16/04/2026",
+       "desc": "PAGO APC",
+       "importe": 575.0,
+       "tipo": "honorario",
+       "honorario": 575.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 575.0,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [],
+     "esperado": 575.0
+    },
+    "may": {
+     "movs": [
+      {
+       "mes": "may",
+       "fecha": "27/05/2026",
+       "desc": "PAGO APC",
+       "importe": 575.0,
+       "tipo": "honorario",
+       "honorario": 575.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 575.0,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [],
+     "esperado": 575.0
+    },
+    "jun": {
+     "movs": [],
+     "razones": [
+      "no hubo cobro este mes; se regularizó en otro"
+     ],
+     "esperado": 575.0
+    },
+    "jul": {
+     "movs": [],
+     "razones": [
+      "no hubo cobro este mes; se regularizó en otro"
+     ],
+     "esperado": 575.0
+    },
+    "ago": {
+     "movs": [
+      {
+       "mes": "ago",
+       "fecha": "07/08/2026",
+       "desc": "PAGO APC JUNIO",
+       "importe": 575.0,
+       "tipo": "honorario",
+       "honorario": 575.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 575.0,
+       "desvio": 0.0
+      },
+      {
+       "mes": "ago",
+       "fecha": "21/08/2026",
+       "desc": "PAGO APC JULIO",
+       "importe": 575.0,
+       "tipo": "honorario",
+       "honorario": 575.0,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 575.0,
+       "desvio": 0.0
+      }
+     ],
+     "razones": [
+      "cobró 2 mensualidades en el mismo mes"
+     ],
+     "esperado": 575.0
+    },
+    "sep": {
+     "movs": [
+      {
+       "mes": "sep",
+       "fecha": "29/09/2026",
+       "desc": "PAGO APC Y PAUTA",
+       "importe": 625.0,
+       "tipo": "pauta",
+       "honorario": 0.0,
+       "pauta": 625.0,
+       "puntual": 0.0,
+       "esperado": 575.0,
+       "desvio": null
+      }
+     ],
+     "razones": [
+      "el giro trae pauta del cliente, que no es facturación",
+      "cobró por debajo de su tarifa"
+     ],
+     "esperado": 575.0
+    },
+    "oct": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 575.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 575.0
+    }
+   },
+   "meses_activo": 4,
+   "primer_mes": "abr",
+   "ultimo_mes": "sep",
+   "cuadra": true,
+   "desvios": [],
+   "dobles": [
+    {
+     "mes": "ago",
+     "n": 2
+    }
+   ],
+   "inferido": "",
+   "detalle": [
+    {
+     "mes": "abr",
+     "fecha": "16/04/2026",
+     "desc": "PAGO APC",
+     "importe": 575.0,
+     "tipo": "honorario",
+     "honorario": 575.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 575.0,
+     "desvio": 0.0
+    },
+    {
+     "mes": "may",
+     "fecha": "27/05/2026",
+     "desc": "PAGO APC",
+     "importe": 575.0,
+     "tipo": "honorario",
+     "honorario": 575.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 575.0,
+     "desvio": 0.0
+    },
+    {
+     "mes": "ago",
+     "fecha": "07/08/2026",
+     "desc": "PAGO APC JUNIO",
+     "importe": 575.0,
+     "tipo": "honorario",
+     "honorario": 575.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 575.0,
+     "desvio": 0.0
+    },
+    {
+     "mes": "ago",
+     "fecha": "21/08/2026",
+     "desc": "PAGO APC JULIO",
+     "importe": 575.0,
+     "tipo": "honorario",
+     "honorario": 575.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 575.0,
+     "desvio": 0.0
+    },
+    {
+     "mes": "sep",
+     "fecha": "29/09/2026",
+     "desc": "PAGO APC Y PAUTA",
+     "importe": 625.0,
+     "tipo": "pauta",
+     "honorario": 0.0,
+     "pauta": 625.0,
+     "puntual": 0.0,
+     "esperado": 575.0,
+     "desvio": null
     }
    ]
   },
@@ -7273,8 +7600,8 @@
    "ret_ir": 0,
    "ret_iva": 0,
    "cambios": {},
-   "cobrado_total": 2582.5,
-   "honorario_total": 2582.5,
+   "cobrado_total": 2870.0,
+   "honorario_total": 2870.0,
    "pauta_total": 0.0,
    "puntual_total": 0.0,
    "por_mes": {
@@ -7333,15 +7660,21 @@
      "cobrado": 0.0
     },
     "oct": {
-     "honorario": 287.5,
+     "honorario": 575.0,
      "pauta": 0.0,
      "puntual": 0.0,
-     "cobrado": 287.5
+     "cobrado": 575.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
    "cobro": "al día",
-   "cubierto_hasta": 9,
+   "cubierto_hasta": 10,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
    "atraso_meses": 0.0,
@@ -7513,9 +7846,30 @@
        "puntual": 0.0,
        "esperado": 287.5,
        "desvio": 0.0
+      },
+      {
+       "mes": "oct",
+       "fecha": "30/10/2026",
+       "desc": "PAGO PROVITA",
+       "importe": 287.5,
+       "tipo": "honorario",
+       "honorario": 287.5,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": 287.5,
+       "desvio": 0.0
       }
      ],
-     "razones": [],
+     "razones": [
+      "cobró 2 mensualidades en el mismo mes"
+     ],
+     "esperado": 287.5
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 287.5
     }
    },
@@ -7527,6 +7881,10 @@
    "dobles": [
     {
      "mes": "mar",
+     "n": 2
+    },
+    {
+     "mes": "oct",
      "n": 2
     }
    ],
@@ -7639,6 +7997,18 @@
      "puntual": 0.0,
      "esperado": 287.5,
      "desvio": 0.0
+    },
+    {
+     "mes": "oct",
+     "fecha": "30/10/2026",
+     "desc": "PAGO PROVITA",
+     "importe": 287.5,
+     "tipo": "honorario",
+     "honorario": 287.5,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": 287.5,
+     "desvio": 0.0
     }
    ]
   },
@@ -7719,14 +8089,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 430.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
-   "pendiente": 0.0,
-   "cobro": "al día",
+   "pendiente": 430.0,
+   "cobro": "1 mes",
    "cubierto_hasta": 9,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": 0.0,
+   "atraso_meses": 1.0,
    "ficha_mes": {
     "ene": {
      "movs": [],
@@ -7862,6 +8238,13 @@
       }
      ],
      "razones": [],
+     "esperado": 430.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 430.0
     }
    },
@@ -8024,6 +8407,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -8031,7 +8420,7 @@
    "cubierto_hasta": 3,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": 6.0,
+   "atraso_meses": 7.0,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -8136,6 +8525,13 @@
      "esperado": 400.0
     },
     "oct": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 400.0
+    },
+    "nov": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -8271,6 +8667,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -8278,7 +8680,7 @@
    "cubierto_hasta": 3,
    "cobro_fuente": "periodo declarado en el último cobro",
    "cobro_nota": "",
-   "atraso_meses": 6.0,
+   "atraso_meses": 7.0,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -8377,6 +8779,13 @@
      "esperado": 450.0
     },
     "oct": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 450.0
+    },
+    "nov": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -8507,14 +8916,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 135.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
-   "pendiente": 0.0,
-   "cobro": "al día",
+   "pendiente": 135.0,
+   "cobro": "1 mes",
    "cubierto_hasta": 9,
    "cobro_fuente": "mensualidades cobradas frente a las devengadas",
    "cobro_nota": "",
-   "atraso_meses": 0.0,
+   "atraso_meses": 1.0,
    "ficha_mes": {
     "ene": {
      "movs": [],
@@ -8686,6 +9101,13 @@
       }
      ],
      "razones": [],
+     "esperado": 135.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 135.0
     }
    },
@@ -8889,14 +9311,20 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 120.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
-   "pendiente": 120.0,
-   "cobro": "1 mes",
+   "pendiente": 240.0,
+   "cobro": "2 meses",
    "cubierto_hasta": 8,
    "cobro_fuente": "periodo declarado en el último cobro; ojo, algún cobro anterior no declara mes",
    "cobro_nota": "",
-   "atraso_meses": 1.0,
+   "atraso_meses": 2.0,
    "ficha_mes": {
     "ene": {
      "movs": [
@@ -9079,6 +9507,13 @@
       }
      ],
      "razones": [],
+     "esperado": 120.0
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 120.0
     }
    },
@@ -9294,6 +9729,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -9380,6 +9821,13 @@
      "esperado": null
     },
     "oct": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "nov": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -9486,6 +9934,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -9570,6 +10024,13 @@
      "esperado": null
     },
     "oct": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "nov": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -9676,6 +10137,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -9762,6 +10229,13 @@
      "esperado": null
     },
     "oct": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "nov": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -9868,6 +10342,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 108.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -9989,6 +10469,13 @@
       }
      ],
      "razones": [],
+     "esperado": null
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": null
     }
    },
@@ -10127,6 +10614,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -10213,6 +10706,13 @@
      "esperado": null
     },
     "oct": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "nov": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -10319,6 +10819,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -10405,6 +10911,13 @@
      "esperado": null
     },
     "oct": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "nov": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -10511,6 +11024,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 115.0
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -10600,6 +11119,13 @@
      ],
      "razones": [],
      "esperado": null
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
     }
    },
    "meses_activo": 1,
@@ -10623,21 +11149,225 @@
      "desvio": null
     }
    ]
+  },
+  {
+   "cliente": "INTERÉS",
+   "estado": "sin tarifa",
+   "nota": "falta confirmar tarifa",
+   "fee": null,
+   "fee_inicial": null,
+   "con_iva": false,
+   "facturado_mes": null,
+   "retenido_mes": null,
+   "a_cobrar_mes": null,
+   "ret_ir": 0,
+   "ret_iva": 0,
+   "cambios": {},
+   "cobrado_total": 0.01,
+   "honorario_total": 0.01,
+   "pauta_total": 0.0,
+   "puntual_total": 0.0,
+   "por_mes": {
+    "ene": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "feb": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "mar": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "abr": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "may": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "jun": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "jul": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "ago": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "sep": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "oct": {
+     "honorario": 0.01,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.01
+    },
+    "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    }
+   },
+   "pendiente": 0,
+   "cobro": "n/a",
+   "cubierto_hasta": null,
+   "cobro_fuente": "mensualidades cobradas frente a las devengadas",
+   "cobro_nota": "",
+   "atraso_meses": null,
+   "ficha_mes": {
+    "ene": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    },
+    "feb": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    },
+    "mar": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    },
+    "abr": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    },
+    "may": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    },
+    "jun": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    },
+    "jul": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    },
+    "ago": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    },
+    "sep": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    },
+    "oct": {
+     "movs": [
+      {
+       "mes": "oct",
+       "fecha": "31/10/2026",
+       "desc": "INTERÉS",
+       "importe": 0.01,
+       "tipo": "honorario",
+       "honorario": 0.01,
+       "pauta": 0.0,
+       "puntual": 0.0,
+       "esperado": null,
+       "desvio": null
+      }
+     ],
+     "razones": [],
+     "esperado": null
+    },
+    "nov": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    }
+   },
+   "meses_activo": 0,
+   "primer_mes": "",
+   "ultimo_mes": "",
+   "cuadra": true,
+   "desvios": [],
+   "dobles": [],
+   "inferido": "",
+   "detalle": [
+    {
+     "mes": "oct",
+     "fecha": "31/10/2026",
+     "desc": "INTERÉS",
+     "importe": 0.01,
+     "tipo": "honorario",
+     "honorario": 0.01,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "esperado": null,
+     "desvio": null
+    }
+   ]
   }
  ],
  "totales": {
-  "honorario": 103381.08,
+  "honorario": 107088.59,
   "pauta": 10649.12,
   "puntual": 5883.77,
-  "cobrado": 119913.97
+  "cobrado": 123621.48
  },
  "honorarios_recurrentes_mes": 12619.98,
  "retenido_mes": 825.02,
  "avisos": [
   "Cobro de marzo sin identificar: no está en el tarifario (cobrado 653.00)",
-  "REVISAR A QUEMPERTENECE: no está en el tarifario (cobrado 115.00)"
+  "REVISAR A QUEMPERTENECE: no está en el tarifario (cobrado 115.00)",
+  "INTERÉS: no está en el tarifario (cobrado 0.01)"
  ],
- "pendiente_cobro": 4856.0,
- "cuentas_al_dia": 17,
+ "pendiente_cobro": 9807.98,
+ "cuentas_al_dia": 10,
  "cuentas_activas": 22
 }
