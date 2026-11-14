@@ -145,15 +145,15 @@
   },
   {
    "mes": "nov",
-   "ingresos": 345.0,
+   "ingresos": 465.0,
    "pauta_cobrada": 0.0,
    "pauta_pagada": -0.0,
    "pauta_neta": -0.0,
    "costo_fijo": 3415.75,
    "costo_variable": 0.0,
    "costo_total": 3415.75,
-   "resultado": -3070.75,
-   "margen_contribucion": 345.0,
+   "resultado": -2950.75,
+   "margen_contribucion": 465.0,
    "margen_pct": 100.0
   }
  ],
@@ -195,7 +195,7 @@
    "ago": 11849.98,
    "sep": 11226.25,
    "oct": 12689.33,
-   "nov": 345.0
+   "nov": 465.0
   },
   "Equipos": {
    "ene": -75.0,
@@ -1013,6 +1013,29 @@
    }
   },
   {
+   "cliente": "Friends Guides",
+   "total": 1320.0,
+   "pct": 1.2,
+   "pagos": 11,
+   "meses_activo": 10,
+   "primer_mes": "ene",
+   "ultimo_mes": "nov",
+   "fee_promedio": 132.0,
+   "por_mes": {
+    "ene": 120.0,
+    "feb": 120.0,
+    "mar": 120.0,
+    "abr": 120.0,
+    "may": 120.0,
+    "jun": 0.0,
+    "jul": 120.0,
+    "ago": 120.0,
+    "sep": 240.0,
+    "oct": 120.0,
+    "nov": 120.0
+   }
+  },
+  {
    "cliente": "Pasteur",
    "total": 1280.0,
    "pct": 1.1,
@@ -1055,29 +1078,6 @@
     "ago": 135.0,
     "sep": 0.0,
     "oct": 135.0,
-    "nov": 0.0
-   }
-  },
-  {
-   "cliente": "Friends Guides",
-   "total": 1200.0,
-   "pct": 1.0,
-   "pagos": 10,
-   "meses_activo": 9,
-   "primer_mes": "ene",
-   "ultimo_mes": "oct",
-   "fee_promedio": 133.33,
-   "por_mes": {
-    "ene": 120.0,
-    "feb": 120.0,
-    "mar": 120.0,
-    "abr": 120.0,
-    "may": 120.0,
-    "jun": 0.0,
-    "jul": 120.0,
-    "ago": 120.0,
-    "sep": 240.0,
-    "oct": 120.0,
     "nov": 0.0
    }
   },
@@ -6777,10 +6777,10 @@
   }
  ],
  "totales": {
-  "ingresos": 114314.6,
+  "ingresos": 114434.6,
   "costo_fijo": 90691.04,
   "costo_variable": 12737.68,
-  "resultado": 6455.79,
-  "movimientos": 753
+  "resultado": 6575.79,
+  "movimientos": 754
  }
 }

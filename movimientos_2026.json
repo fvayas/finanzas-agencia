@@ -12046,5 +12046,21 @@
   "categoria": "Danna Cardenas",
   "detalle": "SUELDO DANNA CARDENAS",
   "tipo_original": "https://drive.google.com/file/d/1RSQbGSLMHqMOvJud24EfnYA2wu6VjPzT/view?usp=drivesdk"
+ },
+ {
+  "fecha": "14/11/2026",
+  "anio": 2026,
+  "mes_num": 11,
+  "mes": "nov",
+  "referencia": "01-00752",
+  "descripcion": "PAGO FRIENDS GUIDES",
+  "ingreso": 120.0,
+  "egreso": 0.0,
+  "neto": 120.0,
+  "naturaleza": "OPERATIVO",
+  "grupo": "Ingresos - Fee mensual",
+  "categoria": "Friends Guides",
+  "detalle": "PAGO FRIENDS GUIDES",
+  "tipo_original": "https://drive.google.com/file/d/1s4_IkmRV79WOUuwO6SgLCD0oyY8hx6FQ/view?usp=drivesdk"
  }
 ]
