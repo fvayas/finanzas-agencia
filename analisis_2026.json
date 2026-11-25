@@ -145,16 +145,16 @@
   },
   {
    "mes": "nov",
-   "ingresos": 4047.5,
+   "ingresos": 4947.5,
    "pauta_cobrada": 0.0,
    "pauta_pagada": 1696.92,
    "pauta_neta": 1696.92,
    "costo_fijo": 5449.01,
    "costo_variable": 803.45,
    "costo_total": 7949.38,
-   "resultado": -3901.88,
-   "margen_contribucion": 1547.13,
-   "margen_pct": 38.2
+   "resultado": -3001.88,
+   "margen_contribucion": 2447.13,
+   "margen_pct": 49.5
   }
  ],
  "grupos": {
@@ -195,7 +195,7 @@
    "ago": 11849.98,
    "sep": 11226.25,
    "oct": 12689.33,
-   "nov": 3917.5
+   "nov": 4817.5
   },
   "Equipos": {
    "ene": -75.0,
@@ -532,7 +532,7 @@
   {
    "cliente": "Speedy",
    "total": 13110.0,
-   "pct": 11.1,
+   "pct": 11.0,
    "pagos": 6,
    "meses_activo": 5,
    "primer_mes": "jun",
@@ -553,9 +553,32 @@
    }
   },
   {
+   "cliente": "Uninova",
+   "total": 10723.0,
+   "pct": 9.0,
+   "pagos": 14,
+   "meses_activo": 11,
+   "primer_mes": "ene",
+   "ultimo_mes": "nov",
+   "fee_promedio": 974.82,
+   "por_mes": {
+    "ene": 900.0,
+    "feb": 900.0,
+    "mar": 900.0,
+    "abr": 900.0,
+    "may": 900.0,
+    "jun": 900.0,
+    "jul": 1256.0,
+    "ago": 1147.0,
+    "sep": 1120.0,
+    "oct": 900.0,
+    "nov": 900.0
+   }
+  },
+  {
    "cliente": "Healthy Girl",
    "total": 10513.12,
-   "pct": 8.9,
+   "pct": 8.8,
    "pagos": 9,
    "meses_activo": 7,
    "primer_mes": "feb",
@@ -576,32 +599,9 @@
    }
   },
   {
-   "cliente": "Uninova",
-   "total": 9823.0,
-   "pct": 8.3,
-   "pagos": 13,
-   "meses_activo": 10,
-   "primer_mes": "ene",
-   "ultimo_mes": "oct",
-   "fee_promedio": 982.3,
-   "por_mes": {
-    "ene": 900.0,
-    "feb": 900.0,
-    "mar": 900.0,
-    "abr": 900.0,
-    "may": 900.0,
-    "jun": 900.0,
-    "jul": 1256.0,
-    "ago": 1147.0,
-    "sep": 1120.0,
-    "oct": 900.0,
-    "nov": 0.0
-   }
-  },
-  {
    "cliente": "Fiammingo",
    "total": 9373.5,
-   "pct": 8.0,
+   "pct": 7.9,
    "pagos": 11,
    "meses_activo": 10,
    "primer_mes": "feb",
@@ -624,7 +624,7 @@
   {
    "cliente": "Samari",
    "total": 7655.58,
-   "pct": 6.5,
+   "pct": 6.4,
    "pagos": 13,
    "meses_activo": 9,
    "primer_mes": "ene",
@@ -716,7 +716,7 @@
   {
    "cliente": "Cigarra",
    "total": 4657.5,
-   "pct": 4.0,
+   "pct": 3.9,
    "pagos": 9,
    "meses_activo": 9,
    "primer_mes": "ene",
@@ -1198,9 +1198,9 @@
   }
  ],
  "concentracion": {
-  "top1": 11.1,
-  "top3": 28.3,
-  "top5": 42.8
+  "top1": 11.0,
+  "top3": 28.8,
+  "top5": 43.1
  },
  "equipo": [
   {
@@ -6967,10 +6967,10 @@
   }
  ],
  "totales": {
-  "ingresos": 118017.1,
+  "ingresos": 118917.1,
   "costo_fijo": 92724.3,
   "costo_variable": 13541.13,
-  "resultado": 5624.66,
-  "movimientos": 786
+  "resultado": 6524.66,
+  "movimientos": 787
  }
 }

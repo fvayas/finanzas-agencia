@@ -12574,5 +12574,21 @@
   "categoria": "Salida a FlexiAhorro",
   "detalle": "ENVIO A FLEXIAHORRO",
   "tipo_original": "https://drive.google.com/file/d/1EPBHdCFe6KEo8ip6gIJJKur-qnSRcc-F/view?usp=drivesdk"
+ },
+ {
+  "fecha": "25/11/2026",
+  "anio": 2026,
+  "mes_num": 11,
+  "mes": "nov",
+  "referencia": "01-00785",
+  "descripcion": "PAGO UNINOVA",
+  "ingreso": 900.0,
+  "egreso": 0.0,
+  "neto": 900.0,
+  "naturaleza": "OPERATIVO",
+  "grupo": "Ingresos - Fee mensual",
+  "categoria": "Uninova",
+  "detalle": "PAGO UNINOVA",
+  "tipo_original": "https://drive.google.com/file/d/1uXgPHksJ5eA0KiJyI1b-twBCIGR0RZju/view?usp=drivesdk"
  }
 ]
