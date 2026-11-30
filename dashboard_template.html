@@ -1723,7 +1723,9 @@ el("tiles").innerHTML = tiles.map(t=>`
         // mes contra mes en vez de repetir la lista entera cada vez
         X.pauta_items.forEach(it => {
           const ps = it.tipo === "Pauta" ? pillPT : pillSW;
-          const ok = it.recupera ? `<span style="${pillOK}">se recupera</span>` : "";
+          const pillQ = 'display:inline;font-size:9px;font-weight:700;text-transform:uppercase;letter-spacing:.05em;padding:1px 4px;border-radius:3px;margin-left:6px;background:var(--warn-soft);color:var(--warn)';
+          const ok = it.recupera === true  ? `<span style="${pillOK}">se recupera</span>`
+                   : it.recupera === null  ? `<span style="${pillQ}">sin definir</span>` : "";
           const tot = M.reduce((acc,m) => acc + (it.por_mes[m] || 0), 0);
           h += `<tr class="sub-row"><td style="padding-left:24px"><span style="${ps}">${it.tipo}</span>${it.concepto}${ok}</td>` +
             M.map(m => cel(it.por_mes[m] || 0)).join("") +
@@ -1733,9 +1735,10 @@ el("tiles").innerHTML = tiles.map(t=>`
         const sum = (m, filtro) => X.pauta_items
           .filter(filtro).reduce((a,i) => a + (i.por_mes[m] || 0), 0);
         const cierres = [
-          ["Reembolsado a Francisco", () => true,       "var(--ink)",   600],
-          ["· vuelve del cliente",    i => i.recupera,  "var(--pos)",   400],
-          ["· lo absorbe la agencia", i => !i.recupera, "var(--neg)",   600],
+          ["Reembolsado a Francisco",  () => true,                  "var(--ink)",  600],
+          ["· vuelve del cliente",     i => i.recupera === true,    "var(--pos)",  400],
+          ["· sin definir todavía",    i => i.recupera === null,    "var(--warn)", 400],
+          ["· lo absorbe la agencia",  i => i.recupera === false,   "var(--neg)",  600],
         ];
         cierres.forEach(([rot, f, color, peso]) => {
           const porMes = M.map(m => sum(m, f));

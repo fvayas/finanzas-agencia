@@ -53,29 +53,34 @@ datos["extra"] = {
     # con su importe en cada mes, para poder comparar de un golpe: el libro
     # solo ve un movimiento mensual, esto dice de que se compone.
     #   `recupera` marca lo que el cliente devuelve, asi se ve el costo real.
+    #   None = todavia sin decidir si se recupera (cuenta como que lo pone
+    #   la agencia hasta que se confirme).
     #   Nombres unificados: en la tabla de cada mes algunos vienen escritos
     #   distinto (CapCut / CapCut agencia, Tap Bios / Varios Tap Bios).
     #   El flag de agosto se infiere de la clasificacion de septiembre: los
     #   conceptos se repiten mes a mes y la tabla de agosto no la traia.
+    #   Octubre esta en el libro (1.696,92 el 08/10) pero sin desglose.
     "pauta_items": [
-        {"concepto": "Pauta Pladeco Alpes",      "tipo": "Pauta",    "recupera": True,  "por_mes": {"ago": 384.00, "sep": 384.00}},
+        {"concepto": "Pauta Pladeco Alpes",      "tipo": "Pauta",    "recupera": True,  "por_mes": {"ago": 384.00, "sep": 384.00, "nov": 384.00}},
         {"concepto": "Freepik/Magnific cta 1",   "tipo": "Software", "recupera": False, "por_mes": {"ago": 376.36}},
-        {"concepto": "Campaña Healthy",          "tipo": "Pauta",    "recupera": True,  "por_mes": {"ago": 300.00, "sep": 300.00}},
-        {"concepto": "Pauta Pladeco Santa Rosa", "tipo": "Pauta",    "recupera": True,  "por_mes": {"ago": 256.00, "sep": 256.00}},
-        {"concepto": "CapCut",                   "tipo": "Software", "recupera": False, "por_mes": {"ago": 68.88,  "sep": 68.88}},
-        {"concepto": "ManyChat Samari",          "tipo": "Software", "recupera": True,  "por_mes": {"ago": 52.60,  "sep": 52.50}},
-        {"concepto": "Chatfuel MMWings",         "tipo": "Software", "recupera": True,  "por_mes": {"ago": 31.50,  "sep": 31.50}},
-        {"concepto": "Freepik cta 2",            "tipo": "Software", "recupera": False, "por_mes": {"ago": 31.00,  "sep": 31.00}},
-        {"concepto": "Adobe agencia cta 1",      "tipo": "Software", "recupera": False, "por_mes": {"ago": 30.51,  "sep": 30.51}},
-        {"concepto": "Adobe agencia cta 2",      "tipo": "Software", "recupera": False, "por_mes": {"ago": 29.98,  "sep": 29.98}},
-        {"concepto": "Tap Bios",                 "tipo": "Software", "recupera": False, "por_mes": {"ago": 25.20,  "sep": 25.20}},
-        {"concepto": "Make",                     "tipo": "Software", "recupera": False, "por_mes": {"ago": 24.68,  "sep": 24.68}},
-        {"concepto": "Google espacio agencia",   "tipo": "Software", "recupera": False, "por_mes": {"ago": 24.00,  "sep": 24.00}},
+        {"concepto": "Campaña Healthy",          "tipo": "Pauta",    "recupera": True,  "por_mes": {"ago": 300.00, "sep": 300.00, "nov": 300.00}},
+        {"concepto": "Campaña Healthy Guayaquil","tipo": "Pauta",    "recupera": True,  "por_mes": {"nov": 300.00}},
+        {"concepto": "Pauta Pladeco Santa Rosa", "tipo": "Pauta",    "recupera": True,  "por_mes": {"ago": 256.00, "sep": 256.00, "nov": 256.00}},
+        {"concepto": "CapCut",                   "tipo": "Software", "recupera": False, "por_mes": {"ago": 68.88,  "sep": 68.88, "nov": 68.88}},
+        {"concepto": "Chatfuel MMWings",         "tipo": "Software", "recupera": True,  "por_mes": {"ago": 31.50,  "sep": 31.50, "nov": 57.00}},
+        {"concepto": "ManyChat Samari",          "tipo": "Software", "recupera": True,  "por_mes": {"ago": 52.60,  "sep": 52.50, "nov": 52.50}},
+        {"concepto": "Pauta Pádel (torneo)",     "tipo": "Pauta",    "recupera": None,  "por_mes": {"nov": 50.00}},
+        {"concepto": "Freepik cta 2",            "tipo": "Software", "recupera": False, "por_mes": {"ago": 31.00,  "sep": 31.00, "nov": 31.00}},
+        {"concepto": "Adobe agencia cta 1",      "tipo": "Software", "recupera": False, "por_mes": {"ago": 30.51,  "sep": 30.51, "nov": 30.51}},
+        {"concepto": "Adobe agencia cta 2",      "tipo": "Software", "recupera": False, "por_mes": {"ago": 29.98,  "sep": 29.98, "nov": 29.98}},
+        {"concepto": "Tap Bios",                 "tipo": "Software", "recupera": False, "por_mes": {"ago": 25.20,  "sep": 25.20, "nov": 25.50}},
+        {"concepto": "Make",                     "tipo": "Software", "recupera": False, "por_mes": {"ago": 24.68,  "sep": 24.68, "nov": 24.68}},
+        {"concepto": "Google espacio agencia",   "tipo": "Software", "recupera": False, "por_mes": {"ago": 24.00,  "sep": 24.00, "nov": 24.00}},
         {"concepto": "Personajes Healthy",       "tipo": "Pauta",    "recupera": True,  "por_mes": {"sep": 24.00}},
-        {"concepto": "Chatfuel Healthy",         "tipo": "Software", "recupera": False, "por_mes": {"ago": 18.90,  "sep": 18.90}},
-        {"concepto": "ManyChat Velas",           "tipo": "Software", "recupera": False, "por_mes": {"ago": 18.00,  "sep": 18.00}},
-        {"concepto": "Reproducciones Healthy",   "tipo": "Pauta",    "recupera": True,  "por_mes": {"ago": 18.00,  "sep": 18.00}},
-        {"concepto": "ElevenLabs Samari",        "tipo": "Software", "recupera": False, "por_mes": {"ago": 7.97,   "sep": 7.97}},
+        {"concepto": "Chatfuel Healthy",         "tipo": "Software", "recupera": False, "por_mes": {"ago": 18.90,  "sep": 18.90, "nov": 18.90}},
+        {"concepto": "ManyChat Velas",           "tipo": "Software", "recupera": False, "por_mes": {"ago": 18.00,  "sep": 18.00, "nov": 18.00}},
+        {"concepto": "Reproducciones Healthy",   "tipo": "Pauta",    "recupera": True,  "por_mes": {"ago": 18.00,  "sep": 18.00, "nov": 18.00}},
+        {"concepto": "ElevenLabs Samari",        "tipo": "Software", "recupera": False, "por_mes": {"ago": 7.97,   "sep": 7.97,  "nov": 7.97}},
     ],
 }
 
