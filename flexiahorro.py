@@ -49,6 +49,7 @@ CICLOS = [
     # (desde, hasta, saldo_anterior, saldo_cierre, interes_del_periodo)
     ("24/04/2026", "19/06/2026",  7_458.81,  7_626.11, 42.43),
     ("19/06/2026", "21/08/2026",  7_626.11, 12_207.73, 69.61),
+    ("21/08/2026", "23/10/2026", 12_207.73, 14_395.31, 94.58),
 ]
 
 # El banco abona "CR AH PROGRAMADO" (ahorro programado, 20,00 al mes) que no

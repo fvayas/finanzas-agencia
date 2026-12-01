@@ -110,11 +110,22 @@
    "interes": 69.61,
    "teorico": 12187.73,
    "desvio": 20.0
+  },
+  {
+   "desde": "21/08/2026",
+   "hasta": "23/10/2026",
+   "saldo_anterior": 12207.73,
+   "saldo_cierre": 14395.31,
+   "hoja_envia": 21003.0,
+   "hoja_saca": 18910.0,
+   "interes": 94.58,
+   "teorico": 14395.31,
+   "desvio": 0.0
   }
  ],
- "saldo_verificado": 12207.73,
- "saldo_verificado_fecha": "21/08/2026",
- "interes_ciclos": 112.04,
+ "saldo_verificado": 14395.31,
+ "saldo_verificado_fecha": "23/10/2026",
+ "interes_ciclos": 206.62,
  "interes_2026": 131.05,
  "neto_2026": 9512.46,
  "saldo_inicial": 1626.84,

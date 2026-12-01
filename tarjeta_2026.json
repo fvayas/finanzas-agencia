@@ -16,8 +16,8 @@
   {
    "concepto": "Whataform",
    "familia": "Software",
-   "total": 560.37,
-   "n": 9,
+   "total": 666.77,
+   "n": 11,
    "por_mes": {
     "ene": 79.8,
     "feb": 79.8,
@@ -28,8 +28,8 @@
     "jul": 53.2,
     "ago": 53.2,
     "sep": 53.2,
-    "oct": 0.0,
-    "nov": 0.0
+    "oct": 53.2,
+    "nov": 53.2
    },
    "movs": [
     {
@@ -85,6 +85,18 @@
      "fecha": "10/08",
      "desc": "WHATAFORM ECUECU",
      "importe": 53.2
+    },
+    {
+     "mes": "oct",
+     "fecha": "10/09",
+     "desc": "WHATAFORM FL USA",
+     "importe": 53.2
+    },
+    {
+     "mes": "nov",
+     "fecha": "10/10",
+     "desc": "WHATAFORM",
+     "importe": 53.2
     }
    ]
   },
@@ -136,6 +148,93 @@
      "fecha": "03/08",
      "desc": "PTP - DL - TIKTOK",
      "importe": 100.0
+    }
+   ]
+  },
+  {
+   "concepto": "ChatGPT",
+   "familia": "Software",
+   "total": 220.0,
+   "n": 11,
+   "por_mes": {
+    "ene": 20.0,
+    "feb": 20.0,
+    "mar": 20.0,
+    "abr": 20.0,
+    "may": 20.0,
+    "jun": 20.0,
+    "jul": 20.0,
+    "ago": 20.0,
+    "sep": 20.0,
+    "oct": 20.0,
+    "nov": 20.0
+   },
+   "movs": [
+    {
+     "mes": "ene",
+     "fecha": "28/12",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
+    },
+    {
+     "mes": "feb",
+     "fecha": "28/01",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
+    },
+    {
+     "mes": "mar",
+     "fecha": "28/02",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
+    },
+    {
+     "mes": "abr",
+     "fecha": "28/03",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
+    },
+    {
+     "mes": "may",
+     "fecha": "28/04",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
+    },
+    {
+     "mes": "jun",
+     "fecha": "28/05",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
+    },
+    {
+     "mes": "jul",
+     "fecha": "28/06",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
+    },
+    {
+     "mes": "ago",
+     "fecha": "28/07",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
+    },
+    {
+     "mes": "sep",
+     "fecha": "28/08",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
+    },
+    {
+     "mes": "oct",
+     "fecha": "28/09",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
+    },
+    {
+     "mes": "nov",
+     "fecha": "28/10",
+     "desc": "OPENAI *CHATGPT SUBSCR",
+     "importe": 20.0
     }
    ]
   },
@@ -215,85 +314,10 @@
    ]
   },
   {
-   "concepto": "ChatGPT",
-   "familia": "Software",
-   "total": 180.0,
-   "n": 9,
-   "por_mes": {
-    "ene": 20.0,
-    "feb": 20.0,
-    "mar": 20.0,
-    "abr": 20.0,
-    "may": 20.0,
-    "jun": 20.0,
-    "jul": 20.0,
-    "ago": 20.0,
-    "sep": 20.0,
-    "oct": 0.0,
-    "nov": 0.0
-   },
-   "movs": [
-    {
-     "mes": "ene",
-     "fecha": "28/12",
-     "desc": "OPENAI *CHATGPT SUBSCR",
-     "importe": 20.0
-    },
-    {
-     "mes": "feb",
-     "fecha": "28/01",
-     "desc": "OPENAI *CHATGPT SUBSCR",
-     "importe": 20.0
-    },
-    {
-     "mes": "mar",
-     "fecha": "28/02",
-     "desc": "OPENAI *CHATGPT SUBSCR",
-     "importe": 20.0
-    },
-    {
-     "mes": "abr",
-     "fecha": "28/03",
-     "desc": "OPENAI *CHATGPT SUBSCR",
-     "importe": 20.0
-    },
-    {
-     "mes": "may",
-     "fecha": "28/04",
-     "desc": "OPENAI *CHATGPT SUBSCR",
-     "importe": 20.0
-    },
-    {
-     "mes": "jun",
-     "fecha": "28/05",
-     "desc": "OPENAI *CHATGPT SUBSCR",
-     "importe": 20.0
-    },
-    {
-     "mes": "jul",
-     "fecha": "28/06",
-     "desc": "OPENAI *CHATGPT SUBSCR",
-     "importe": 20.0
-    },
-    {
-     "mes": "ago",
-     "fecha": "28/07",
-     "desc": "OPENAI *CHATGPT SUBSCR",
-     "importe": 20.0
-    },
-    {
-     "mes": "sep",
-     "fecha": "28/08",
-     "desc": "OPENAI *CHATGPT SUBSCR",
-     "importe": 20.0
-    }
-   ]
-  },
-  {
    "concepto": "Speedy Com",
    "familia": "Software",
-   "total": 78.0,
-   "n": 4,
+   "total": 117.0,
+   "n": 6,
    "por_mes": {
     "ene": 0.0,
     "feb": 0.0,
@@ -304,8 +328,8 @@
     "jul": 19.5,
     "ago": 19.5,
     "sep": 19.5,
-    "oct": 0.0,
-    "nov": 0.0
+    "oct": 19.5,
+    "nov": 19.5
    },
    "movs": [
     {
@@ -331,6 +355,87 @@
      "fecha": "01/09",
      "desc": "SPEEDY COM P/R",
      "importe": 19.5
+    },
+    {
+     "mes": "oct",
+     "fecha": "01/10",
+     "desc": "SPEEDY COM P/R",
+     "importe": 19.5
+    },
+    {
+     "mes": "nov",
+     "fecha": "01/11",
+     "desc": "SPEEDY COM P/R",
+     "importe": 19.5
+    }
+   ]
+  },
+  {
+   "concepto": "Apple",
+   "familia": "Software",
+   "total": 56.91,
+   "n": 8,
+   "por_mes": {
+    "ene": 0.0,
+    "feb": 0.0,
+    "mar": 0.0,
+    "abr": 0.0,
+    "may": 14.97,
+    "jun": 6.99,
+    "jul": 6.99,
+    "ago": 6.99,
+    "sep": 6.99,
+    "oct": 6.99,
+    "nov": 6.99
+   },
+   "movs": [
+    {
+     "mes": "may",
+     "fecha": "28/04",
+     "desc": "APPLE.COM/BILLSA",
+     "importe": 14.28
+    },
+    {
+     "mes": "may",
+     "fecha": "29/04",
+     "desc": "APPLE.COM/BILLSA",
+     "importe": 0.69
+    },
+    {
+     "mes": "jun",
+     "fecha": "28/05",
+     "desc": "APPLE.COM/BILLSA",
+     "importe": 6.99
+    },
+    {
+     "mes": "jul",
+     "fecha": "28/06",
+     "desc": "APPLE.COM/BILLSA",
+     "importe": 6.99
+    },
+    {
+     "mes": "ago",
+     "fecha": "28/07",
+     "desc": "APPLE.COM/BILLCU",
+     "importe": 6.99
+    },
+    {
+     "mes": "sep",
+     "fecha": "28/08",
+     "desc": "APPLE.COM/BILLCU",
+     "importe": 6.99
+    },
+    {
+     "mes": "oct",
+     "fecha": "28/09",
+     "desc": "APPLE.COM/BILL",
+     "importe": 6.99
+    },
+    {
+     "mes": "nov",
+     "fecha": "28/10",
+     "desc": "APPLE.COM/BILL",
+     "importe": 6.99
     }
    ]
   },
@@ -376,63 +481,6 @@
      "fecha": "05/05",
      "desc": "CAPCUT 002ARG",
      "importe": 13.99
-    }
-   ]
-  },
-  {
-   "concepto": "Apple",
-   "familia": "Software",
-   "total": 42.93,
-   "n": 6,
-   "por_mes": {
-    "ene": 0.0,
-    "feb": 0.0,
-    "mar": 0.0,
-    "abr": 0.0,
-    "may": 14.97,
-    "jun": 6.99,
-    "jul": 6.99,
-    "ago": 6.99,
-    "sep": 6.99,
-    "oct": 0.0,
-    "nov": 0.0
-   },
-   "movs": [
-    {
-     "mes": "may",
-     "fecha": "28/04",
-     "desc": "APPLE.COM/BILLSA",
-     "importe": 14.28
-    },
-    {
-     "mes": "may",
-     "fecha": "29/04",
-     "desc": "APPLE.COM/BILLSA",
-     "importe": 0.69
-    },
-    {
-     "mes": "jun",
-     "fecha": "28/05",
-     "desc": "APPLE.COM/BILLSA",
-     "importe": 6.99
-    },
-    {
-     "mes": "jul",
-     "fecha": "28/06",
-     "desc": "APPLE.COM/BILLSA",
-     "importe": 6.99
-    },
-    {
-     "mes": "ago",
-     "fecha": "28/07",
-     "desc": "APPLE.COM/BILLCU",
-     "importe": 6.99
-    },
-    {
-     "mes": "sep",
-     "fecha": "28/08",
-     "desc": "APPLE.COM/BILLCU",
-     "importe": 6.99
     }
    ]
   },
@@ -484,8 +532,8 @@
   {
    "concepto": "Retención IVA servicios digitales",
    "familia": "Impuestos",
-   "total": 148.37,
-   "n": 9,
+   "total": 172.43,
+   "n": 11,
    "por_mes": {
     "ene": 14.97,
     "feb": 15.39,
@@ -496,8 +544,8 @@
     "jul": 15.48,
     "ago": 15.48,
     "sep": 15.48,
-    "oct": 0,
-    "nov": 0
+    "oct": 12.03,
+    "nov": 12.03
    },
    "movs": [
     {
@@ -553,14 +601,26 @@
      "fecha": "",
      "desc": "Retención IVA servicios digitales",
      "importe": 15.48
+    },
+    {
+     "mes": "oct",
+     "fecha": "",
+     "desc": "Retención IVA servicios digitales",
+     "importe": 12.03
+    },
+    {
+     "mes": "nov",
+     "fecha": "",
+     "desc": "Retención IVA servicios digitales",
+     "importe": 12.03
     }
    ]
   },
   {
    "concepto": "Intereses por financiar el saldo",
    "familia": "Financiero",
-   "total": 17.67,
-   "n": 9,
+   "total": 19.24,
+   "n": 11,
    "por_mes": {
     "ene": 1.97,
     "feb": 1.63,
@@ -571,8 +631,8 @@
     "jul": 0.77,
     "ago": 1.46,
     "sep": 1.4,
-    "oct": 0,
-    "nov": 0
+    "oct": 1.19,
+    "nov": 0.38
    },
    "movs": [
     {
@@ -628,6 +688,18 @@
      "fecha": "",
      "desc": "Intereses por financiar el saldo",
      "importe": 1.4
+    },
+    {
+     "mes": "oct",
+     "fecha": "",
+     "desc": "Intereses por financiar el saldo",
+     "importe": 1.19
+    },
+    {
+     "mes": "nov",
+     "fecha": "",
+     "desc": "Intereses por financiar el saldo",
+     "importe": 0.38
     }
    ]
   },
@@ -646,8 +718,8 @@
     "jul": 0.0,
     "ago": 50.6,
     "sep": 0.0,
-    "oct": 0,
-    "nov": 0
+    "oct": 0.0,
+    "nov": 0.0
    },
    "movs": [
     {
@@ -669,15 +741,15 @@
   "jul": 149.13,
   "ago": 290.23,
   "sep": 139.57,
-  "oct": 0.0,
-  "nov": 0.0
+  "oct": 112.91,
+  "nov": 112.1
  },
- "total": 1849.29,
+ "total": 2074.3,
  "familias": {
-  "Software": 1113.06,
+  "Software": 1312.44,
   "Pauta": 500.0,
-  "Impuestos": 148.37,
-  "Financiero": 68.27,
+  "Impuestos": 172.43,
+  "Financiero": 69.84,
   "Oficina": 19.59
  },
  "pagado_hoja": 2097.26,
@@ -813,7 +885,7 @@
    }
   ]
  },
- "diferencia": 247.97,
+ "diferencia": 22.96,
  "tarjeta": "Mastercard ····3129",
  "titular": "Rodriguez Ponce Ana Paula"
 }

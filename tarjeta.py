@@ -107,6 +107,16 @@ CONSUMOS = [
     ("sep", "28/08", "OPENAI *CHATGPT SUBSCR",      20.00),
     ("sep", "28/08", "APPLE.COM/BILLCU",             6.99),
     ("sep", "01/09", "SPEEDY COM P/R",              19.50),
+    # --- OCTUBRE (07/09 - 06/10) --- Opus Clip ya no aparece: dado de baja
+    ("oct", "10/09", "WHATAFORM FL USA",            53.20),
+    ("oct", "28/09", "OPENAI *CHATGPT SUBSCR",      20.00),
+    ("oct", "28/09", "APPLE.COM/BILL",               6.99),
+    ("oct", "01/10", "SPEEDY COM P/R",              19.50),
+    # --- NOVIEMBRE (07/10 - 06/11) ---
+    ("nov", "10/10", "WHATAFORM",                   53.20),
+    ("nov", "28/10", "OPENAI *CHATGPT SUBSCR",      20.00),
+    ("nov", "28/10", "APPLE.COM/BILL",               6.99),
+    ("nov", "01/11", "SPEEDY COM P/R",              19.50),
 ]
 
 # Retencion de IVA sobre servicios digitales e intereses de financiamiento,
@@ -124,12 +134,14 @@ CARGOS = {
     "jul": {"ret_iva": 15.48, "interes": 0.77, "membresia": 0.00},
     "ago": {"ret_iva": 15.48, "interes": 1.46, "membresia": 50.60},
     "sep": {"ret_iva": 15.48, "interes": 1.40, "membresia": 0.00},
+    "oct": {"ret_iva": 12.03, "interes": 1.19, "membresia": 0.00},
+    "nov": {"ret_iva": 12.03, "interes": 0.38, "membresia": 0.00},
 }
 
 # Total a pagar que declara cada estado, para poder validar
 TOTAL_ESTADO = {"ene": 239.74, "feb": 359.71, "mar": 494.24, "abr": 457.87,
                 "may": 543.49, "jun": 141.82, "jul": 260.94, "ago": 260.23,
-                "sep": 324.24}
+                "sep": 324.24, "oct": 80.66, "nov": 162.76}
 
 
 def clasifica(desc):
