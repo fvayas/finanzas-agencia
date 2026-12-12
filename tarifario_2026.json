@@ -10,7 +10,8 @@
   "ago",
   "sep",
   "oct",
-  "nov"
+  "nov",
+  "dic"
  ],
  "clientes": [
   {
@@ -92,6 +93,12 @@
      "cobrado": 2436.0
     },
     "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "dic": {
      "honorario": 0.0,
      "pauta": 0.0,
      "puntual": 0.0,
@@ -245,6 +252,13 @@
      "esperado": 2436.0
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 2436.0
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -419,6 +433,12 @@
      "pauta": 1357.45,
      "puntual": 0.0,
      "cobrado": 1357.45
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -646,6 +666,13 @@
      "razones": [
       "el giro trae pauta del cliente, que no es facturación",
       "cobró por debajo de su tarifa"
+     ],
+     "esperado": 690.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
      ],
      "esperado": 690.0
     }
@@ -886,6 +913,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 400.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 400.0,
@@ -1203,6 +1236,13 @@
       }
      ],
      "razones": [],
+     "esperado": 400.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 400.0
     }
    },
@@ -1527,6 +1567,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 900.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -1775,6 +1821,13 @@
       }
      ],
      "razones": [],
+     "esperado": 900.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 900.0
     }
    },
@@ -2046,6 +2099,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 920.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -2256,6 +2315,13 @@
       }
      ],
      "razones": [],
+     "esperado": 920.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 920.0
     }
    },
@@ -2486,6 +2552,12 @@
      "pauta": 0.0,
      "puntual": 42.99,
      "cobrado": 764.22
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 721.23,
@@ -2739,6 +2811,13 @@
      ],
      "razones": [
       "lo que pasa del fee es pago de modelos y viáticos de producción"
+     ],
+     "esperado": 721.23
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
      ],
      "esperado": 721.23
     }
@@ -3011,6 +3090,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 700.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -3221,6 +3306,13 @@
       }
      ],
      "razones": [],
+     "esperado": 700.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 700.0
     }
    },
@@ -3454,6 +3546,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 507.5
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 558.25,
@@ -3664,6 +3762,13 @@
      ],
      "razones": [
       "cobró por debajo de su tarifa"
+     ],
+     "esperado": 558.25
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
      ],
      "esperado": 558.25
     }
@@ -3906,6 +4011,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 450.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -4160,6 +4271,13 @@
      ],
      "razones": [
       "llegó en 2 giros distintos"
+     ],
+     "esperado": 450.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
      ],
      "esperado": 450.0
     }
@@ -4432,6 +4550,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 1035.0,
@@ -4611,6 +4735,13 @@
      "esperado": 517.5
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 517.5
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -4821,6 +4952,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 1500.0,
@@ -5017,6 +5154,13 @@
      "esperado": 500.0
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 500.0
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -5237,6 +5381,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 1150.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -5406,6 +5556,13 @@
      ],
      "razones": [
       "cobró 2 mensualidades en el mismo mes"
+     ],
+     "esperado": 575.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
      ],
      "esperado": 575.0
     }
@@ -5596,6 +5753,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 650.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 1300.0,
@@ -5749,6 +5912,13 @@
       }
      ],
      "razones": [],
+     "esperado": 650.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 650.0
     }
    },
@@ -5922,6 +6092,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 339.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -6121,6 +6297,13 @@
       }
      ],
      "razones": [],
+     "esperado": 339.5
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 339.5
     }
    },
@@ -6349,6 +6532,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 340.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 345.0,
@@ -6560,6 +6749,13 @@
       }
      ],
      "razones": [],
+     "esperado": 345.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 345.0
     }
    },
@@ -6801,6 +6997,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 300.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -7008,6 +7210,13 @@
       }
      ],
      "razones": [],
+     "esperado": 300.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 300.0
     }
    },
@@ -7241,6 +7450,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 300.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0.0,
@@ -7446,6 +7661,13 @@
       }
      ],
      "razones": [],
+     "esperado": 300.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 300.0
     }
    },
@@ -7674,6 +7896,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 345.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 345.0,
@@ -7857,6 +8085,13 @@
       }
      ],
      "razones": [],
+     "esperado": 345.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 345.0
     }
    },
@@ -8061,6 +8296,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 287.5,
@@ -8257,6 +8498,13 @@
      "esperado": 287.5
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 287.5
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -8486,6 +8734,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 860.0,
@@ -8632,6 +8886,13 @@
      "esperado": 430.0
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 430.0
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -8804,6 +9065,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -8923,6 +9190,13 @@
      "esperado": 400.0
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 400.0
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -9064,6 +9338,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -9177,6 +9457,13 @@
      "esperado": 450.0
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 450.0
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -9313,6 +9600,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 120.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 240.0,
@@ -9521,6 +9814,13 @@
       }
      ],
      "razones": [],
+     "esperado": 120.0
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": 120.0
     }
    },
@@ -9754,6 +10054,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 270.0,
@@ -9936,6 +10242,13 @@
      "esperado": 135.0
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": 135.0
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -10149,6 +10462,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -10242,6 +10561,13 @@
      "esperado": null
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -10354,6 +10680,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -10445,6 +10777,13 @@
      "esperado": null
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -10557,6 +10896,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -10650,6 +10995,13 @@
      "esperado": null
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -10762,6 +11114,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 460.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -10857,6 +11215,13 @@
       }
      ],
      "razones": [],
+     "esperado": null
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": null
     }
    },
@@ -10961,6 +11326,12 @@
      "cobrado": 108.0
     },
     "nov": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
+    },
+    "dic": {
      "honorario": 0.0,
      "pauta": 0.0,
      "puntual": 0.0,
@@ -11089,6 +11460,13 @@
      "esperado": null
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -11237,6 +11615,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -11330,6 +11714,13 @@
      "esperado": null
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -11442,6 +11833,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -11535,6 +11932,13 @@
      "esperado": null
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -11647,6 +12051,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 130.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -11742,6 +12152,13 @@
       }
      ],
      "razones": [],
+     "esperado": null
+    },
+    "dic": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
      "esperado": null
     }
    },
@@ -11850,6 +12267,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -11941,6 +12364,13 @@
      "esperado": null
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "dejó de cobrarse a partir de aquí"
+     ],
+     "esperado": null
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "dejó de cobrarse a partir de aquí"
@@ -12053,6 +12483,12 @@
      "pauta": 0.0,
      "puntual": 0.0,
      "cobrado": 0.0
+    },
+    "dic": {
+     "honorario": 0.0,
+     "pauta": 0.0,
+     "puntual": 0.0,
+     "cobrado": 0.0
     }
    },
    "pendiente": 0,
@@ -12144,6 +12580,13 @@
      "esperado": null
     },
     "nov": {
+     "movs": [],
+     "razones": [
+      "todavía no era cliente"
+     ],
+     "esperado": null
+    },
+    "dic": {
      "movs": [],
      "razones": [
       "todavía no era cliente"

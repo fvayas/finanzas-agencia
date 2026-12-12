@@ -12942,5 +12942,37 @@
   "categoria": "Pago tarjeta de credito",
   "detalle": "PAGO TARJETA DE CREDITO",
   "tipo_original": "https://drive.google.com/file/d/1jrC6KkvogPtxLcresS_KyVqCd32XjpUo/view?usp=drivesdk"
+ },
+ {
+  "fecha": "11/12/2026",
+  "anio": 2026,
+  "mes_num": 12,
+  "mes": "dic",
+  "referencia": "01-00809",
+  "descripcion": "PAPAS CUMPLE ANA",
+  "ingreso": 0.0,
+  "egreso": 6.0,
+  "neto": -6.0,
+  "naturaleza": "OPERATIVO",
+  "grupo": "Egresos - Sin identificar",
+  "categoria": "REVISAR",
+  "detalle": "PAPAS CUMPLE ANA",
+  "tipo_original": "https://drive.google.com/file/d/1MlE7KOegf1Y0ch8PtrpW2pgT56DkyC38/view?usp=drivesdk"
+ },
+ {
+  "fecha": "11/12/2026",
+  "anio": 2026,
+  "mes_num": 12,
+  "mes": "dic",
+  "referencia": "01-00810",
+  "descripcion": "PASTEL ANA",
+  "ingreso": 0.0,
+  "egreso": 24.08,
+  "neto": -24.08,
+  "naturaleza": "OPERATIVO",
+  "grupo": "Egresos - Sin identificar",
+  "categoria": "REVISAR",
+  "detalle": "PASTEL ANA",
+  "tipo_original": "https://drive.google.com/file/d/1eb5adbH4FVPExAw8Gq7ZLPA2yghCnqeE/view?usp=drivesdk"
  }
 ]
