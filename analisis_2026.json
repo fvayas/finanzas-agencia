@@ -159,16 +159,16 @@
   },
   {
    "mes": "dic",
-   "ingresos": 0.0,
+   "ingresos": 300.0,
    "pauta_cobrada": 0.0,
    "pauta_pagada": -0.0,
    "pauta_neta": -0.0,
    "costo_fijo": 0.0,
    "costo_variable": 0.0,
    "costo_total": 0.0,
-   "resultado": 0.0,
-   "margen_contribucion": 0.0,
-   "margen_pct": 0.0
+   "resultado": 300.0,
+   "margen_contribucion": 300.0,
+   "margen_pct": 100.0
   }
  ],
  "grupos": {
@@ -212,7 +212,7 @@
    "sep": 11226.25,
    "oct": 12689.33,
    "nov": 8185.72,
-   "dic": 0.0
+   "dic": 300.0
   },
   "Equipos": {
    "ene": -75.0,
@@ -832,6 +832,30 @@
    }
   },
   {
+   "cliente": "Absolute",
+   "total": 3900.0,
+   "pct": 3.2,
+   "pagos": 12,
+   "meses_activo": 12,
+   "primer_mes": "ene",
+   "ultimo_mes": "dic",
+   "fee_promedio": 325.0,
+   "por_mes": {
+    "ene": 600.0,
+    "feb": 300.0,
+    "mar": 300.0,
+    "abr": 300.0,
+    "may": 300.0,
+    "jun": 300.0,
+    "jul": 300.0,
+    "ago": 300.0,
+    "sep": 300.0,
+    "oct": 300.0,
+    "nov": 300.0,
+    "dic": 300.0
+   }
+  },
+  {
    "cliente": "El Motor",
    "total": 3900.0,
    "pct": 3.2,
@@ -900,30 +924,6 @@
     "sep": 340.0,
     "oct": 340.0,
     "nov": 340.0,
-    "dic": 0.0
-   }
-  },
-  {
-   "cliente": "Absolute",
-   "total": 3600.0,
-   "pct": 2.9,
-   "pagos": 11,
-   "meses_activo": 11,
-   "primer_mes": "ene",
-   "ultimo_mes": "nov",
-   "fee_promedio": 327.27,
-   "por_mes": {
-    "ene": 600.0,
-    "feb": 300.0,
-    "mar": 300.0,
-    "abr": 300.0,
-    "may": 300.0,
-    "jun": 300.0,
-    "jul": 300.0,
-    "ago": 300.0,
-    "sep": 300.0,
-    "oct": 300.0,
-    "nov": 300.0,
     "dic": 0.0
    }
   },
@@ -7188,10 +7188,10 @@
   }
  ],
  "totales": {
-  "ingresos": 122860.32,
+  "ingresos": 123160.32,
   "costo_fijo": 95904.3,
   "costo_variable": 13707.67,
-  "resultado": 8478.79,
-  "movimientos": 811
+  "resultado": 8778.79,
+  "movimientos": 812
  }
 }
