@@ -12990,5 +12990,53 @@
   "categoria": "Absolute",
   "detalle": "PAGO ABSOLUTE",
   "tipo_original": "https://drive.google.com/file/d/1EC1MF410N304hzSMv3plPu9salKM1cME/view?usp=drivesdk"
+ },
+ {
+  "fecha": "24/12/2026",
+  "anio": 2026,
+  "mes_num": 12,
+  "mes": "dic",
+  "referencia": "01-00812",
+  "descripcion": "PAGO MM WINGS",
+  "ingreso": 135.0,
+  "egreso": 0.0,
+  "neto": 135.0,
+  "naturaleza": "OPERATIVO",
+  "grupo": "Ingresos - Fee mensual",
+  "categoria": "MM Wings",
+  "detalle": "PAGO MM WINGS",
+  "tipo_original": "https://drive.google.com/file/d/15xpwCHvDu0tV68gr1YUaa4DTP5jTvl2S/view?usp=drivesdk"
+ },
+ {
+  "fecha": "24/12/2026",
+  "anio": 2026,
+  "mes_num": 12,
+  "mes": "dic",
+  "referencia": "01-00813",
+  "descripcion": "PAGO FRIENDS GUIDES",
+  "ingreso": 120.0,
+  "egreso": 0.0,
+  "neto": 120.0,
+  "naturaleza": "OPERATIVO",
+  "grupo": "Ingresos - Fee mensual",
+  "categoria": "Friends Guides",
+  "detalle": "PAGO FRIENDS GUIDES",
+  "tipo_original": "https://drive.google.com/file/d/1HUQ4-JTslX6lcGPbIEVt2ksnOYtz9pt1/view?usp=drivesdk"
+ },
+ {
+  "fecha": "24/12/2026",
+  "anio": 2026,
+  "mes_num": 12,
+  "mes": "dic",
+  "referencia": "01-00814",
+  "descripcion": "PAGO LUZ",
+  "ingreso": 0.0,
+  "egreso": 94.53,
+  "neto": -94.53,
+  "naturaleza": "OPERATIVO",
+  "grupo": "Estructura",
+  "categoria": "Servicios basicos",
+  "detalle": "PAGO LUZ",
+  "tipo_original": "https://drive.google.com/file/d/1JWbgF8o8TZHP2c83mw7-v9sjDBP7vdOQ/view?usp=drivesdk"
  }
 ]

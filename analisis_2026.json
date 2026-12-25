@@ -159,15 +159,15 @@
   },
   {
    "mes": "dic",
-   "ingresos": 300.0,
+   "ingresos": 555.0,
    "pauta_cobrada": 0.0,
    "pauta_pagada": -0.0,
    "pauta_neta": -0.0,
-   "costo_fijo": 0.0,
+   "costo_fijo": 94.53,
    "costo_variable": 0.0,
-   "costo_total": 0.0,
-   "resultado": 300.0,
-   "margen_contribucion": 300.0,
+   "costo_total": 94.53,
+   "resultado": 460.47,
+   "margen_contribucion": 555.0,
    "margen_pct": 100.0
   }
  ],
@@ -198,7 +198,7 @@
    "sep": -431.45,
    "oct": -485.89,
    "nov": -406.2,
-   "dic": 0.0
+   "dic": -94.53
   },
   "Ingresos - Fee mensual": {
    "ene": 7128.63,
@@ -212,7 +212,7 @@
    "sep": 11226.25,
    "oct": 12689.33,
    "nov": 8185.72,
-   "dic": 300.0
+   "dic": 555.0
   },
   "Equipos": {
    "ene": -75.0,
@@ -594,7 +594,7 @@
   {
    "cliente": "Uninova",
    "total": 10723.0,
-   "pct": 8.8,
+   "pct": 8.7,
    "pagos": 14,
    "meses_activo": 11,
    "primer_mes": "ene",
@@ -642,7 +642,7 @@
   {
    "cliente": "Fiammingo",
    "total": 9373.5,
-   "pct": 7.7,
+   "pct": 7.6,
    "pagos": 11,
    "meses_activo": 10,
    "primer_mes": "feb",
@@ -690,7 +690,7 @@
   {
    "cliente": "Velsana",
    "total": 8145.0,
-   "pct": 6.7,
+   "pct": 6.6,
    "pagos": 11,
    "meses_activo": 10,
    "primer_mes": "ene",
@@ -1048,6 +1048,30 @@
    }
   },
   {
+   "cliente": "Friends Guides",
+   "total": 1440.0,
+   "pct": 1.2,
+   "pagos": 12,
+   "meses_activo": 11,
+   "primer_mes": "ene",
+   "ultimo_mes": "dic",
+   "fee_promedio": 130.91,
+   "por_mes": {
+    "ene": 120.0,
+    "feb": 120.0,
+    "mar": 120.0,
+    "abr": 120.0,
+    "may": 120.0,
+    "jun": 0.0,
+    "jul": 120.0,
+    "ago": 120.0,
+    "sep": 240.0,
+    "oct": 120.0,
+    "nov": 120.0,
+    "dic": 120.0
+   }
+  },
+  {
    "cliente": "Nono",
    "total": 1350.0,
    "pct": 1.1,
@@ -1072,27 +1096,27 @@
    }
   },
   {
-   "cliente": "Friends Guides",
-   "total": 1320.0,
+   "cliente": "MM Wings",
+   "total": 1350.0,
    "pct": 1.1,
-   "pagos": 11,
-   "meses_activo": 10,
-   "primer_mes": "ene",
-   "ultimo_mes": "nov",
-   "fee_promedio": 132.0,
+   "pagos": 10,
+   "meses_activo": 9,
+   "primer_mes": "feb",
+   "ultimo_mes": "dic",
+   "fee_promedio": 150.0,
    "por_mes": {
-    "ene": 120.0,
-    "feb": 120.0,
-    "mar": 120.0,
-    "abr": 120.0,
-    "may": 120.0,
-    "jun": 0.0,
-    "jul": 120.0,
-    "ago": 120.0,
-    "sep": 240.0,
-    "oct": 120.0,
-    "nov": 120.0,
-    "dic": 0.0
+    "ene": 0.0,
+    "feb": 270.0,
+    "mar": 135.0,
+    "abr": 135.0,
+    "may": 135.0,
+    "jun": 135.0,
+    "jul": 135.0,
+    "ago": 135.0,
+    "sep": 0.0,
+    "oct": 135.0,
+    "nov": 0.0,
+    "dic": 135.0
    }
   },
   {
@@ -1115,30 +1139,6 @@
     "ago": 0.0,
     "sep": 0.0,
     "oct": 0.0,
-    "nov": 0.0,
-    "dic": 0.0
-   }
-  },
-  {
-   "cliente": "MM Wings",
-   "total": 1215.0,
-   "pct": 1.0,
-   "pagos": 9,
-   "meses_activo": 8,
-   "primer_mes": "feb",
-   "ultimo_mes": "oct",
-   "fee_promedio": 151.88,
-   "por_mes": {
-    "ene": 0.0,
-    "feb": 270.0,
-    "mar": 135.0,
-    "abr": 135.0,
-    "may": 135.0,
-    "jun": 135.0,
-    "jul": 135.0,
-    "ago": 135.0,
-    "sep": 0.0,
-    "oct": 135.0,
     "nov": 0.0,
     "dic": 0.0
    }
@@ -1266,8 +1266,8 @@
  ],
  "concentracion": {
   "top1": 10.7,
-  "top3": 28.1,
-  "top5": 42.7
+  "top3": 28.0,
+  "top5": 42.5
  },
  "equipo": [
   {
@@ -6195,6 +6195,123 @@
   },
   {
    "grupo": "Estructura",
+   "categoria": "Servicios basicos",
+   "total": 276.33,
+   "n": 10,
+   "por_mes": {
+    "ene": 5.84,
+    "feb": 5.89,
+    "mar": 0.0,
+    "abr": 11.42,
+    "may": 0.0,
+    "jun": 9.84,
+    "jul": 126.5,
+    "ago": 0.0,
+    "sep": 11.04,
+    "oct": 5.48,
+    "nov": 5.79,
+    "dic": 94.53
+   },
+   "detalle": {
+    "ene": {
+     "movs": [
+      {
+       "fecha": "22/01/2026",
+       "desc": "PAGO AGUA MES DE ENERO",
+       "importe": 5.84
+      }
+     ],
+     "razones": []
+    },
+    "feb": {
+     "movs": [
+      {
+       "fecha": "20/02/2026",
+       "desc": "PAGO AGUA FEBRERO",
+       "importe": 5.89
+      }
+     ],
+     "razones": []
+    },
+    "abr": {
+     "movs": [
+      {
+       "fecha": "10/04/2026",
+       "desc": "PAGO AGUA MES DE MARZO",
+       "importe": 11.42
+      }
+     ],
+     "razones": []
+    },
+    "jun": {
+     "movs": [
+      {
+       "fecha": "01/06/2026",
+       "desc": "PAGO DE AGUA",
+       "importe": 9.84
+      }
+     ],
+     "razones": []
+    },
+    "jul": {
+     "movs": [
+      {
+       "fecha": "10/07/2026",
+       "desc": "PAGO DE AGUA",
+       "importe": 11.01
+      },
+      {
+       "fecha": "31/07/2026",
+       "desc": "PAGO DE LUZ DESDE ENERO A JULIO A FRANCISCO VAYAS",
+       "importe": 115.49
+      }
+     ],
+     "razones": []
+    },
+    "sep": {
+     "movs": [
+      {
+       "fecha": "14/09/2026",
+       "desc": "PAGO DE AGUA",
+       "importe": 11.04
+      }
+     ],
+     "razones": []
+    },
+    "oct": {
+     "movs": [
+      {
+       "fecha": "13/10/2026",
+       "desc": "PAGO DE AGUA",
+       "importe": 5.48
+      }
+     ],
+     "razones": []
+    },
+    "nov": {
+     "movs": [
+      {
+       "fecha": "18/11/2026",
+       "desc": "PAGO DE AGUA MÁS 0,31 COMISIÓN",
+       "importe": 5.79
+      }
+     ],
+     "razones": []
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "24/12/2026",
+       "desc": "PAGO LUZ",
+       "importe": 94.53
+      }
+     ],
+     "razones": []
+    }
+   }
+  },
+  {
+   "grupo": "Estructura",
    "categoria": "Internet",
    "total": 256.45,
    "n": 4,
@@ -6441,113 +6558,6 @@
        "fecha": "10/11/2026",
        "desc": "BOTELLON",
        "importe": 2.0
-      }
-     ],
-     "razones": []
-    }
-   }
-  },
-  {
-   "grupo": "Estructura",
-   "categoria": "Servicios basicos",
-   "total": 181.8,
-   "n": 9,
-   "por_mes": {
-    "ene": 5.84,
-    "feb": 5.89,
-    "mar": 0.0,
-    "abr": 11.42,
-    "may": 0.0,
-    "jun": 9.84,
-    "jul": 126.5,
-    "ago": 0.0,
-    "sep": 11.04,
-    "oct": 5.48,
-    "nov": 5.79,
-    "dic": 0.0
-   },
-   "detalle": {
-    "ene": {
-     "movs": [
-      {
-       "fecha": "22/01/2026",
-       "desc": "PAGO AGUA MES DE ENERO",
-       "importe": 5.84
-      }
-     ],
-     "razones": []
-    },
-    "feb": {
-     "movs": [
-      {
-       "fecha": "20/02/2026",
-       "desc": "PAGO AGUA FEBRERO",
-       "importe": 5.89
-      }
-     ],
-     "razones": []
-    },
-    "abr": {
-     "movs": [
-      {
-       "fecha": "10/04/2026",
-       "desc": "PAGO AGUA MES DE MARZO",
-       "importe": 11.42
-      }
-     ],
-     "razones": []
-    },
-    "jun": {
-     "movs": [
-      {
-       "fecha": "01/06/2026",
-       "desc": "PAGO DE AGUA",
-       "importe": 9.84
-      }
-     ],
-     "razones": []
-    },
-    "jul": {
-     "movs": [
-      {
-       "fecha": "10/07/2026",
-       "desc": "PAGO DE AGUA",
-       "importe": 11.01
-      },
-      {
-       "fecha": "31/07/2026",
-       "desc": "PAGO DE LUZ DESDE ENERO A JULIO A FRANCISCO VAYAS",
-       "importe": 115.49
-      }
-     ],
-     "razones": []
-    },
-    "sep": {
-     "movs": [
-      {
-       "fecha": "14/09/2026",
-       "desc": "PAGO DE AGUA",
-       "importe": 11.04
-      }
-     ],
-     "razones": []
-    },
-    "oct": {
-     "movs": [
-      {
-       "fecha": "13/10/2026",
-       "desc": "PAGO DE AGUA",
-       "importe": 5.48
-      }
-     ],
-     "razones": []
-    },
-    "nov": {
-     "movs": [
-      {
-       "fecha": "18/11/2026",
-       "desc": "PAGO DE AGUA MÁS 0,31 COMISIÓN",
-       "importe": 5.79
       }
      ],
      "razones": []
@@ -7188,10 +7198,10 @@
   }
  ],
  "totales": {
-  "ingresos": 123160.32,
-  "costo_fijo": 95904.3,
+  "ingresos": 123415.32,
+  "costo_fijo": 95998.83,
   "costo_variable": 13707.67,
-  "resultado": 8778.79,
-  "movimientos": 812
+  "resultado": 8939.26,
+  "movimientos": 815
  }
 }
