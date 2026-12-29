@@ -146,29 +146,29 @@
   },
   {
    "mes": "nov",
-   "ingresos": 8890.72,
+   "ingresos": 11326.73,
    "pauta_cobrada": 1357.45,
    "pauta_pagada": 1696.92,
    "pauta_neta": 339.47,
    "costo_fijo": 8629.01,
    "costo_variable": 969.99,
    "costo_total": 9938.47,
-   "resultado": -1047.75,
-   "margen_contribucion": 7581.26,
-   "margen_pct": 85.3
+   "resultado": 1388.26,
+   "margen_contribucion": 10017.27,
+   "margen_pct": 88.4
   },
   {
    "mes": "dic",
-   "ingresos": 555.0,
-   "pauta_cobrada": 0.0,
+   "ingresos": 964.3,
+   "pauta_cobrada": 1046.0,
    "pauta_pagada": -0.0,
-   "pauta_neta": -0.0,
-   "costo_fijo": 94.53,
-   "costo_variable": 0.0,
-   "costo_total": 94.53,
-   "resultado": 460.47,
-   "margen_contribucion": 555.0,
-   "margen_pct": 100.0
+   "pauta_neta": -1046.0,
+   "costo_fijo": 4783.19,
+   "costo_variable": 47.27,
+   "costo_total": 3784.46,
+   "resultado": -2820.16,
+   "margen_contribucion": 1963.03,
+   "margen_pct": 203.6
   }
  ],
  "grupos": {
@@ -184,7 +184,7 @@
    "sep": -5471.16,
    "oct": -5125.75,
    "nov": -4830.75,
-   "dic": 0.0
+   "dic": -4288.25
   },
   "Estructura": {
    "ene": -588.35,
@@ -198,7 +198,7 @@
    "sep": -431.45,
    "oct": -485.89,
    "nov": -406.2,
-   "dic": -94.53
+   "dic": -494.94
   },
   "Ingresos - Fee mensual": {
    "ene": 7128.63,
@@ -211,8 +211,8 @@
    "ago": 11849.98,
    "sep": 11226.25,
    "oct": 12689.33,
-   "nov": 8185.72,
-   "dic": 555.0
+   "nov": 10621.72,
+   "dic": 842.5
   },
   "Equipos": {
    "ene": -75.0,
@@ -254,7 +254,7 @@
    "sep": -43.09,
    "oct": -83.36,
    "nov": -95.23,
-   "dic": 0.0
+   "dic": -47.27
   },
   "Pauta": {
    "ene": -574.03,
@@ -365,7 +365,7 @@
    "ago": 185.0,
    "sep": 185.0,
    "oct": 0.0,
-   "nov": 115.0,
+   "nov": 115.01,
    "dic": 0.0
   },
   "Ingresos - Produccion": {
@@ -380,7 +380,7 @@
    "sep": 0.0,
    "oct": 0.0,
    "nov": 0.0,
-   "dic": 0.0
+   "dic": 121.8
   },
   "Devoluciones": {
    "ene": 0.0,
@@ -436,7 +436,7 @@
    "sep": 1265.0,
    "oct": 640.0,
    "nov": 1357.45,
-   "dic": 0.0
+   "dic": 1046.0
   },
   "Ingresos - Sin identificar": {
    "ene": 0.0,
@@ -494,7 +494,7 @@
    "sep": 1499.0,
    "oct": -1240.0,
    "nov": -820.26,
-   "dic": 0.0
+   "dic": 1133.0
   },
   "Retiro de socios": {
    "ene": 0.0,
@@ -512,13 +512,13 @@
   }
  },
  "promedios": {
-  "ingresos": 11169.12,
+  "ingresos": 11390.58,
   "costo_fijo": 8718.57,
   "costo_variable": 1679.75,
-  "ratio_variable": 0.1504,
-  "mc_ratio": 0.8496,
-  "breakeven": 10261.88,
-  "breakeven_sin_socios": 6691.03,
+  "ratio_variable": 0.1475,
+  "mc_ratio": 0.8525,
+  "breakeven": 10226.68,
+  "breakeven_sin_socios": 6668.09,
   "sueldo_socios": 3033.82
  },
  "run_rate": {
@@ -528,14 +528,14 @@
    "nov"
   ],
   "mes_en_curso": "dic",
-  "ingresos": 10694.77,
+  "ingresos": 11506.77,
   "costo_fijo": 8907.74,
   "costo_variable": 1105.63,
-  "resultado": 681.4,
-  "ratio_variable": 0.1034,
-  "mc_ratio": 0.8966,
-  "breakeven": 9935.02,
-  "holgura": 759.75
+  "resultado": 1493.4,
+  "ratio_variable": 0.0961,
+  "mc_ratio": 0.9039,
+  "breakeven": 9854.78,
+  "holgura": 1651.99
  },
  "familias": {
   "ingreso": [
@@ -569,13 +569,13 @@
  "clientes": [
   {
    "cliente": "Speedy",
-   "total": 13110.0,
-   "pct": 10.7,
-   "pagos": 6,
-   "meses_activo": 5,
+   "total": 15546.0,
+   "pct": 12.4,
+   "pagos": 7,
+   "meses_activo": 6,
    "primer_mes": "jun",
-   "ultimo_mes": "oct",
-   "fee_promedio": 2622.0,
+   "ultimo_mes": "nov",
+   "fee_promedio": 2591.0,
    "por_mes": {
     "ene": 0.0,
     "feb": 0.0,
@@ -587,14 +587,14 @@
     "ago": 2436.0,
     "sep": 2436.0,
     "oct": 2436.0,
-    "nov": 0.0,
+    "nov": 2436.0,
     "dic": 0.0
    }
   },
   {
    "cliente": "Uninova",
    "total": 10723.0,
-   "pct": 8.7,
+   "pct": 8.5,
    "pagos": 14,
    "meses_activo": 11,
    "primer_mes": "ene",
@@ -618,7 +618,7 @@
   {
    "cliente": "Healthy Girl",
    "total": 10513.12,
-   "pct": 8.6,
+   "pct": 8.4,
    "pagos": 9,
    "meses_activo": 7,
    "primer_mes": "feb",
@@ -642,7 +642,7 @@
   {
    "cliente": "Fiammingo",
    "total": 9373.5,
-   "pct": 7.6,
+   "pct": 7.5,
    "pagos": 11,
    "meses_activo": 10,
    "primer_mes": "feb",
@@ -665,13 +665,13 @@
   },
   {
    "cliente": "Samari",
-   "total": 8419.8,
-   "pct": 6.9,
-   "pagos": 14,
-   "meses_activo": 10,
+   "total": 8541.6,
+   "pct": 6.8,
+   "pagos": 15,
+   "meses_activo": 11,
    "primer_mes": "ene",
-   "ultimo_mes": "nov",
-   "fee_promedio": 841.98,
+   "ultimo_mes": "dic",
+   "fee_promedio": 776.51,
    "por_mes": {
     "ene": 738.13,
     "feb": 670.13,
@@ -684,13 +684,13 @@
     "sep": 883.63,
     "oct": 721.23,
     "nov": 764.22,
-    "dic": 0.0
+    "dic": 121.8
    }
   },
   {
    "cliente": "Velsana",
    "total": 8145.0,
-   "pct": 6.6,
+   "pct": 6.5,
    "pagos": 11,
    "meses_activo": 10,
    "primer_mes": "ene",
@@ -714,7 +714,7 @@
   {
    "cliente": "Flota Imbabura",
    "total": 5548.73,
-   "pct": 4.5,
+   "pct": 4.4,
    "pagos": 11,
    "meses_activo": 10,
    "primer_mes": "feb",
@@ -738,7 +738,7 @@
   {
    "cliente": "Nane Vestidos",
    "total": 5474.0,
-   "pct": 4.5,
+   "pct": 4.4,
    "pagos": 14,
    "meses_activo": 11,
    "primer_mes": "ene",
@@ -762,7 +762,7 @@
   {
    "cliente": "Cigarra",
    "total": 4657.5,
-   "pct": 3.8,
+   "pct": 3.7,
    "pagos": 9,
    "meses_activo": 9,
    "primer_mes": "ene",
@@ -786,7 +786,7 @@
   {
    "cliente": "Pladeco",
    "total": 4649.0,
-   "pct": 3.8,
+   "pct": 3.7,
    "pagos": 10,
    "meses_activo": 9,
    "primer_mes": "ene",
@@ -810,7 +810,7 @@
   {
    "cliente": "Confia",
    "total": 4000.0,
-   "pct": 3.3,
+   "pct": 3.2,
    "pagos": 9,
    "meses_activo": 8,
    "primer_mes": "ene",
@@ -834,7 +834,7 @@
   {
    "cliente": "Absolute",
    "total": 3900.0,
-   "pct": 3.2,
+   "pct": 3.1,
    "pagos": 12,
    "meses_activo": 12,
    "primer_mes": "ene",
@@ -858,7 +858,7 @@
   {
    "cliente": "El Motor",
    "total": 3900.0,
-   "pct": 3.2,
+   "pct": 3.1,
    "pagos": 6,
    "meses_activo": 5,
    "primer_mes": "jun",
@@ -882,7 +882,7 @@
   {
    "cliente": "Plasticaucho",
    "total": 3753.5,
-   "pct": 3.1,
+   "pct": 3.0,
    "pagos": 10,
    "meses_activo": 9,
    "primer_mes": "feb",
@@ -906,7 +906,7 @@
   {
    "cliente": "Onco Ambato",
    "total": 3660.0,
-   "pct": 3.0,
+   "pct": 2.9,
    "pagos": 11,
    "meses_activo": 9,
    "primer_mes": "feb",
@@ -930,7 +930,7 @@
   {
    "cliente": "APC",
    "total": 3450.0,
-   "pct": 2.8,
+   "pct": 2.7,
    "pagos": 6,
    "meses_activo": 4,
    "primer_mes": "abr",
@@ -954,7 +954,7 @@
   {
    "cliente": "Chiflido",
    "total": 3300.0,
-   "pct": 2.7,
+   "pct": 2.6,
    "pagos": 11,
    "meses_activo": 11,
    "primer_mes": "ene",
@@ -973,6 +973,30 @@
     "oct": 300.0,
     "nov": 300.0,
     "dic": 0.0
+   }
+  },
+  {
+   "cliente": "Provita",
+   "total": 3157.5,
+   "pct": 2.5,
+   "pagos": 11,
+   "meses_activo": 9,
+   "primer_mes": "feb",
+   "ultimo_mes": "dic",
+   "fee_promedio": 350.83,
+   "por_mes": {
+    "ene": 0.0,
+    "feb": 282.5,
+    "mar": 575.0,
+    "abr": 287.5,
+    "may": 287.5,
+    "jun": 287.5,
+    "jul": 287.5,
+    "ago": 287.5,
+    "sep": 0.0,
+    "oct": 575.0,
+    "nov": 0.0,
+    "dic": 287.5
    }
   },
   {
@@ -996,30 +1020,6 @@
     "sep": 0.0,
     "oct": 345.0,
     "nov": 345.0,
-    "dic": 0.0
-   }
-  },
-  {
-   "cliente": "Provita",
-   "total": 2870.0,
-   "pct": 2.3,
-   "pagos": 10,
-   "meses_activo": 8,
-   "primer_mes": "feb",
-   "ultimo_mes": "oct",
-   "fee_promedio": 358.75,
-   "por_mes": {
-    "ene": 0.0,
-    "feb": 282.5,
-    "mar": 575.0,
-    "abr": 287.5,
-    "may": 287.5,
-    "jun": 287.5,
-    "jul": 287.5,
-    "ago": 287.5,
-    "sep": 0.0,
-    "oct": 575.0,
-    "nov": 0.0,
     "dic": 0.0
    }
   },
@@ -1050,7 +1050,7 @@
   {
    "cliente": "Friends Guides",
    "total": 1440.0,
-   "pct": 1.2,
+   "pct": 1.1,
    "pagos": 12,
    "meses_activo": 11,
    "primer_mes": "ene",
@@ -1265,9 +1265,9 @@
   }
  ],
  "concentracion": {
-  "top1": 10.7,
-  "top3": 28.0,
-  "top5": 42.5
+  "top1": 12.4,
+  "top3": 29.3,
+  "top5": 43.6
  },
  "equipo": [
   {
@@ -1654,12 +1654,12 @@
   {
    "persona": "Alejandra Aponte",
    "grupo": "Nomina fija",
-   "total": 9860.05,
-   "meses": 11,
-   "promedio_mes": 896.37,
+   "total": 10837.55,
+   "meses": 12,
+   "promedio_mes": 903.13,
    "base": 977.91,
    "primer_mes": "ene",
-   "ultimo_mes": "nov",
+   "ultimo_mes": "dic",
    "activo_julio": true,
    "liquidado": false,
    "por_mes": {
@@ -1674,7 +1674,7 @@
     "sep": 977.5,
     "oct": 977.5,
     "nov": 977.5,
-    "dic": 0.0
+    "dic": 977.5
    },
    "detalle": {
     "ene": {
@@ -1834,18 +1834,31 @@
      "delta": null,
      "vs_base": -0.41,
      "cmp_base": true
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "01/12/2026",
+       "importe": 977.5,
+       "desc": "SUELDO ALEJANDRA APONTE"
+      }
+     ],
+     "razones": [],
+     "delta": null,
+     "vs_base": -0.41,
+     "cmp_base": true
     }
    }
   },
   {
    "persona": "Alejandro Vaca",
    "grupo": "Nomina fija",
-   "total": 7507.15,
-   "meses": 11,
-   "promedio_mes": 682.47,
+   "total": 8197.15,
+   "meses": 12,
+   "promedio_mes": 683.1,
    "base": 690.0,
    "primer_mes": "ene",
-   "ultimo_mes": "nov",
+   "ultimo_mes": "dic",
    "activo_julio": true,
    "liquidado": false,
    "por_mes": {
@@ -1860,7 +1873,7 @@
     "sep": 690.0,
     "oct": 690.0,
     "nov": 690.0,
-    "dic": 0.0
+    "dic": 690.0
    },
    "detalle": {
     "ene": {
@@ -2048,18 +2061,31 @@
      "delta": null,
      "vs_base": 0.0,
      "cmp_base": true
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "02/12/2026",
+       "importe": 690.0,
+       "desc": "SUELDO ALEJANDRO VACA"
+      }
+     ],
+     "razones": [],
+     "delta": null,
+     "vs_base": 0.0,
+     "cmp_base": true
     }
    }
   },
   {
    "persona": "Stalin Bonilla",
    "grupo": "Nomina fija",
-   "total": 7166.62,
-   "meses": 11,
-   "promedio_mes": 651.51,
+   "total": 7827.87,
+   "meses": 12,
+   "promedio_mes": 652.32,
    "base": 661.25,
    "primer_mes": "ene",
-   "ultimo_mes": "nov",
+   "ultimo_mes": "dic",
    "activo_julio": true,
    "liquidado": false,
    "por_mes": {
@@ -2074,7 +2100,7 @@
     "sep": 661.25,
     "oct": 661.25,
     "nov": 661.25,
-    "dic": 0.0
+    "dic": 661.25
    },
    "detalle": {
     "ene": {
@@ -2249,18 +2275,31 @@
      "delta": null,
      "vs_base": 0.0,
      "cmp_base": true
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "01/12/2026",
+       "importe": 661.25,
+       "desc": "SUELDO STALIN BONILLA"
+      }
+     ],
+     "razones": [],
+     "delta": null,
+     "vs_base": 0.0,
+     "cmp_base": true
     }
    }
   },
   {
    "persona": "Estefi Jacome",
    "grupo": "Nomina fija",
-   "total": 6297.5,
-   "meses": 11,
-   "promedio_mes": 572.5,
+   "total": 6847.5,
+   "meses": 12,
+   "promedio_mes": 570.62,
    "base": 550.0,
    "primer_mes": "ene",
-   "ultimo_mes": "nov",
+   "ultimo_mes": "dic",
    "activo_julio": true,
    "liquidado": false,
    "por_mes": {
@@ -2275,7 +2314,7 @@
     "sep": 550.0,
     "oct": 550.0,
     "nov": 550.0,
-    "dic": 0.0
+    "dic": 550.0
    },
    "detalle": {
     "ene": {
@@ -2430,18 +2469,31 @@
      "delta": null,
      "vs_base": 0.0,
      "cmp_base": true
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "01/12/2026",
+       "importe": 550.0,
+       "desc": "SUELDO ESTEFI JACOME"
+      }
+     ],
+     "razones": [],
+     "delta": null,
+     "vs_base": 0.0,
+     "cmp_base": true
     }
    }
   },
   {
    "persona": "Danna Cardenas",
    "grupo": "Nomina fija",
-   "total": 5309.9,
-   "meses": 11,
-   "promedio_mes": 482.72,
+   "total": 5791.9,
+   "meses": 12,
+   "promedio_mes": 482.66,
    "base": 482.0,
    "primer_mes": "ene",
-   "ultimo_mes": "nov",
+   "ultimo_mes": "dic",
    "activo_julio": true,
    "liquidado": false,
    "por_mes": {
@@ -2456,7 +2508,7 @@
     "sep": 482.0,
     "oct": 482.0,
     "nov": 482.0,
-    "dic": 0.0
+    "dic": 482.0
    },
    "detalle": {
     "ene": {
@@ -2621,18 +2673,31 @@
      "delta": null,
      "vs_base": 0.0,
      "cmp_base": true
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "01/12/2026",
+       "importe": 482.0,
+       "desc": "SUELDO DANNA CARDENAS"
+      }
+     ],
+     "razones": [],
+     "delta": null,
+     "vs_base": 0.0,
+     "cmp_base": true
     }
    }
   },
   {
    "persona": "Josue Lara",
    "grupo": "Nomina fija",
-   "total": 3703.5,
-   "meses": 6,
-   "promedio_mes": 617.25,
+   "total": 3991.0,
+   "meses": 7,
+   "promedio_mes": 570.14,
    "base": 575.0,
    "primer_mes": "jun",
-   "ultimo_mes": "nov",
+   "ultimo_mes": "dic",
    "activo_julio": true,
    "liquidado": false,
    "por_mes": {
@@ -2647,7 +2712,7 @@
     "sep": 575.0,
     "oct": 575.0,
     "nov": 575.0,
-    "dic": 0.0
+    "dic": 287.5
    },
    "detalle": {
     "jun": {
@@ -2775,6 +2840,24 @@
      ],
      "delta": null,
      "vs_base": 0.0,
+     "cmp_base": true
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "01/12/2026",
+       "importe": 287.5,
+       "desc": "SUELDO JOSUE LARA QUINCENA"
+      }
+     ],
+     "razones": [
+      "cobra por quincenas, no mensual"
+     ],
+     "delta": {
+      "vs": "nov",
+      "dif": -287.5
+     },
+     "vs_base": -287.5,
      "cmp_base": true
     }
    }
@@ -3013,12 +3096,12 @@
   {
    "persona": "Leo Bigotes",
    "grupo": "Nomina fija",
-   "total": 2120.41,
-   "meses": 3,
-   "promedio_mes": 706.8,
-   "base": 690.0,
+   "total": 2760.41,
+   "meses": 4,
+   "promedio_mes": 690.1,
+   "base": 640.0,
    "primer_mes": "sep",
-   "ultimo_mes": "nov",
+   "ultimo_mes": "dic",
    "activo_julio": true,
    "liquidado": false,
    "por_mes": {
@@ -3033,7 +3116,7 @@
     "sep": 1035.41,
     "oct": 690.0,
     "nov": 395.0,
-    "dic": 0.0
+    "dic": 640.0
    },
    "detalle": {
     "sep": {
@@ -3053,7 +3136,7 @@
       "cobra por quincenas, no mensual"
      ],
      "delta": null,
-     "vs_base": 345.41,
+     "vs_base": 395.41,
      "cmp_base": false
     },
     "oct": {
@@ -3076,8 +3159,8 @@
       "vs": "sep",
       "dif": -345.41
      },
-     "vs_base": 0.0,
-     "cmp_base": true
+     "vs_base": 50.0,
+     "cmp_base": false
     },
     "nov": {
      "movs": [
@@ -3099,7 +3182,25 @@
       "vs": "oct",
       "dif": -295.0
      },
-     "vs_base": -295.0,
+     "vs_base": -245.0,
+     "cmp_base": false
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "01/12/2026",
+       "importe": 640.0,
+       "desc": "SUELDO LEO BIGOTES"
+      }
+     ],
+     "razones": [
+      "sube el sueldo"
+     ],
+     "delta": {
+      "vs": "nov",
+      "dif": 245.0
+     },
+     "vs_base": 0.0,
      "cmp_base": true
     }
    }
@@ -3507,8 +3608,8 @@
   {
    "grupo": "Movimiento entre cuentas propias",
    "categoria": "Salida a FlexiAhorro",
-   "total": 95799.0,
-   "n": 95,
+   "total": 98356.0,
+   "n": 97,
    "por_mes": {
     "ene": 20.0,
     "feb": 4820.0,
@@ -3521,7 +3622,7 @@
     "sep": 9951.0,
     "oct": 8600.0,
     "nov": 6716.0,
-    "dic": 0.0
+    "dic": 2557.0
    },
    "detalle": {
     "ene": {
@@ -4053,14 +4154,29 @@
       }
      ],
      "razones": []
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "01/12/2026",
+       "desc": "ENVIO A FLEXIAHORRO",
+       "importe": 2537.0
+      },
+      {
+       "fecha": "07/12/2026",
+       "desc": "ENVIO A FLEXIAHORRO AUTOMÁTICO",
+       "importe": 20.0
+      }
+     ],
+     "razones": []
     }
    }
   },
   {
    "grupo": "Movimiento entre cuentas propias",
    "categoria": "Entrada desde FlexiAhorro",
-   "total": -83363.28,
-   "n": 77,
+   "total": -87053.28,
+   "n": 80,
    "por_mes": {
     "ene": 0.0,
     "feb": 0.0,
@@ -4073,7 +4189,7 @@
     "sep": -11450.0,
     "oct": -7360.0,
     "nov": -5895.74,
-    "dic": 0.0
+    "dic": -3690.0
    },
    "detalle": {
     "mar": {
@@ -4505,6 +4621,26 @@
       }
      ],
      "razones": []
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "01/12/2026",
+       "desc": "INGRESO DE FLEXIAHORRO PARA SUELDOS",
+       "importe": -1000.0
+      },
+      {
+       "fecha": "01/12/2026",
+       "desc": "INGRESO DE FLEXIAHORRO PARA SUELDOS",
+       "importe": -2000.0
+      },
+      {
+       "fecha": "02/12/2026",
+       "desc": "INGRESO DE FLEXIAHORRO PARA PAGO SUELDO ALEJO",
+       "importe": -690.0
+      }
+     ],
+     "razones": []
     }
    }
   },
@@ -4680,8 +4816,8 @@
   {
    "grupo": "Estructura",
    "categoria": "Arriendo, condominio y alicuotas",
-   "total": 4509.99,
-   "n": 18,
+   "total": 4910.4,
+   "n": 19,
    "por_mes": {
     "ene": 400.41,
     "feb": 400.41,
@@ -4694,7 +4830,7 @@
     "sep": 420.41,
     "oct": 410.41,
     "nov": 400.41,
-    "dic": 0.0
+    "dic": 400.41
    },
    "detalle": {
     "ene": {
@@ -4838,6 +4974,16 @@
        "fecha": "04/11/2026",
        "desc": "COMISIÓN DE TRANFER DEL ARRIENDO",
        "importe": 0.41
+      }
+     ],
+     "razones": []
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "01/12/2026",
+       "desc": "ARRIENDO OFICINA",
+       "importe": 400.41
       }
      ],
      "razones": []
@@ -5579,169 +5725,10 @@
    }
   },
   {
-   "grupo": "Egresos - Sin identificar",
-   "categoria": "REVISAR",
-   "total": 522.25,
-   "n": 14,
-   "por_mes": {
-    "ene": 0.0,
-    "feb": 0.0,
-    "mar": 0.0,
-    "abr": 0.0,
-    "may": 0.0,
-    "jun": 0.0,
-    "jul": 0.0,
-    "ago": 192.6,
-    "sep": 91.57,
-    "oct": 194.5,
-    "nov": 13.5,
-    "dic": 30.08
-   },
-   "detalle": {
-    "ago": {
-     "movs": [
-      {
-       "fecha": "19/08/2026",
-       "desc": "PAGO SILLAS",
-       "importe": 150.0
-      },
-      {
-       "fecha": "27/08/2026",
-       "desc": "PLOMERO",
-       "importe": 10.0
-      },
-      {
-       "fecha": "28/08/2026",
-       "desc": "COMISIÓN BANCARIA",
-       "importe": 0.41
-      },
-      {
-       "fecha": "28/08/2026",
-       "desc": "RENOVACIÓN FIRMA ELECTRÓNICA 2 AÑOS",
-       "importe": 32.19
-      }
-     ],
-     "razones": []
-    },
-    "sep": {
-     "movs": [
-      {
-       "fecha": "09/09/2026",
-       "desc": "PAGO DE MICROONDAS",
-       "importe": 70.41
-      },
-      {
-       "fecha": "24/09/2026",
-       "desc": "TORRAR ARGOT PASTEL LEO",
-       "importe": 21.16
-      }
-     ],
-     "razones": []
-    },
-    "oct": {
-     "movs": [
-      {
-       "fecha": "01/10/2026",
-       "desc": "PAGO LENCHO RECUPERAR",
-       "importe": 40.0
-      },
-      {
-       "fecha": "19/10/2026",
-       "desc": "PAGO PASTEL MARISSA",
-       "importe": 15.5
-      },
-      {
-       "fecha": "26/10/2026",
-       "desc": "SUELDO COMMUNITY",
-       "importe": 130.0
-      },
-      {
-       "fecha": "30/10/2026",
-       "desc": "COLADA MORADA",
-       "importe": 9.0
-      }
-     ],
-     "razones": []
-    },
-    "nov": {
-     "movs": [
-      {
-       "fecha": "17/11/2026",
-       "desc": "PAGO PAPEL HIGIÉNICO AGENCIA",
-       "importe": 12.9
-      },
-      {
-       "fecha": "19/11/2026",
-       "desc": "COMPRA DE POST ITS",
-       "importe": 0.6
-      }
-     ],
-     "razones": []
-    },
-    "dic": {
-     "movs": [
-      {
-       "fecha": "11/12/2026",
-       "desc": "PAPAS CUMPLE ANA",
-       "importe": 6.0
-      },
-      {
-       "fecha": "11/12/2026",
-       "desc": "PASTEL ANA",
-       "importe": 24.08
-      }
-     ],
-     "razones": []
-    }
-   }
-  },
-  {
-   "grupo": "Marketing propio",
-   "categoria": "Uniformes y branding",
-   "total": 510.0,
-   "n": 2,
-   "por_mes": {
-    "ene": 135.0,
-    "feb": 375.0,
-    "mar": 0.0,
-    "abr": 0.0,
-    "may": 0.0,
-    "jun": 0.0,
-    "jul": 0.0,
-    "ago": 0.0,
-    "sep": 0.0,
-    "oct": 0.0,
-    "nov": 0.0,
-    "dic": 0.0
-   },
-   "detalle": {
-    "ene": {
-     "movs": [
-      {
-       "fecha": "05/01/2026",
-       "desc": "pago 50% capuchas rafael naranjo",
-       "importe": 135.0
-      }
-     ],
-     "razones": []
-    },
-    "feb": {
-     "movs": [
-      {
-       "fecha": "09/02/2026",
-       "desc": "PAGO BRANDING A CAMILA MERLO",
-       "importe": 375.0
-      }
-     ],
-     "razones": []
-    }
-   }
-  },
-  {
    "grupo": "Movilizacion",
    "categoria": "Taxis / parqueo / viaticos",
-   "total": 482.34,
-   "n": 54,
+   "total": 529.61,
+   "n": 57,
    "por_mes": {
     "ene": 21.08,
     "feb": 0.0,
@@ -5754,7 +5741,7 @@
     "sep": 43.09,
     "oct": 83.36,
     "nov": 95.23,
-    "dic": 0.0
+    "dic": 47.27
    },
    "detalle": {
     "ene": {
@@ -6073,6 +6060,185 @@
        "fecha": "26/11/2026",
        "desc": "PARQUEO UNINOVA",
        "importe": 2.28
+      }
+     ],
+     "razones": []
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "01/12/2026",
+       "desc": "TAXIS STALIN NOVIEMBRE",
+       "importe": 10.72
+      },
+      {
+       "fecha": "01/12/2026",
+       "desc": "TAXIS STALIN",
+       "importe": 11.18
+      },
+      {
+       "fecha": "01/12/2026",
+       "desc": "TAXIS LEO BIGOTES",
+       "importe": 25.37
+      }
+     ],
+     "razones": []
+    }
+   }
+  },
+  {
+   "grupo": "Egresos - Sin identificar",
+   "categoria": "REVISAR",
+   "total": 522.25,
+   "n": 14,
+   "por_mes": {
+    "ene": 0.0,
+    "feb": 0.0,
+    "mar": 0.0,
+    "abr": 0.0,
+    "may": 0.0,
+    "jun": 0.0,
+    "jul": 0.0,
+    "ago": 192.6,
+    "sep": 91.57,
+    "oct": 194.5,
+    "nov": 13.5,
+    "dic": 30.08
+   },
+   "detalle": {
+    "ago": {
+     "movs": [
+      {
+       "fecha": "19/08/2026",
+       "desc": "PAGO SILLAS",
+       "importe": 150.0
+      },
+      {
+       "fecha": "27/08/2026",
+       "desc": "PLOMERO",
+       "importe": 10.0
+      },
+      {
+       "fecha": "28/08/2026",
+       "desc": "COMISIÓN BANCARIA",
+       "importe": 0.41
+      },
+      {
+       "fecha": "28/08/2026",
+       "desc": "RENOVACIÓN FIRMA ELECTRÓNICA 2 AÑOS",
+       "importe": 32.19
+      }
+     ],
+     "razones": []
+    },
+    "sep": {
+     "movs": [
+      {
+       "fecha": "09/09/2026",
+       "desc": "PAGO DE MICROONDAS",
+       "importe": 70.41
+      },
+      {
+       "fecha": "24/09/2026",
+       "desc": "TORRAR ARGOT PASTEL LEO",
+       "importe": 21.16
+      }
+     ],
+     "razones": []
+    },
+    "oct": {
+     "movs": [
+      {
+       "fecha": "01/10/2026",
+       "desc": "PAGO LENCHO RECUPERAR",
+       "importe": 40.0
+      },
+      {
+       "fecha": "19/10/2026",
+       "desc": "PAGO PASTEL MARISSA",
+       "importe": 15.5
+      },
+      {
+       "fecha": "26/10/2026",
+       "desc": "SUELDO COMMUNITY",
+       "importe": 130.0
+      },
+      {
+       "fecha": "30/10/2026",
+       "desc": "COLADA MORADA",
+       "importe": 9.0
+      }
+     ],
+     "razones": []
+    },
+    "nov": {
+     "movs": [
+      {
+       "fecha": "17/11/2026",
+       "desc": "PAGO PAPEL HIGIÉNICO AGENCIA",
+       "importe": 12.9
+      },
+      {
+       "fecha": "19/11/2026",
+       "desc": "COMPRA DE POST ITS",
+       "importe": 0.6
+      }
+     ],
+     "razones": []
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "11/12/2026",
+       "desc": "PAPAS CUMPLE ANA",
+       "importe": 6.0
+      },
+      {
+       "fecha": "11/12/2026",
+       "desc": "PASTEL ANA",
+       "importe": 24.08
+      }
+     ],
+     "razones": []
+    }
+   }
+  },
+  {
+   "grupo": "Marketing propio",
+   "categoria": "Uniformes y branding",
+   "total": 510.0,
+   "n": 2,
+   "por_mes": {
+    "ene": 135.0,
+    "feb": 375.0,
+    "mar": 0.0,
+    "abr": 0.0,
+    "may": 0.0,
+    "jun": 0.0,
+    "jul": 0.0,
+    "ago": 0.0,
+    "sep": 0.0,
+    "oct": 0.0,
+    "nov": 0.0,
+    "dic": 0.0
+   },
+   "detalle": {
+    "ene": {
+     "movs": [
+      {
+       "fecha": "05/01/2026",
+       "desc": "pago 50% capuchas rafael naranjo",
+       "importe": 135.0
+      }
+     ],
+     "razones": []
+    },
+    "feb": {
+     "movs": [
+      {
+       "fecha": "09/02/2026",
+       "desc": "PAGO BRANDING A CAMILA MERLO",
+       "importe": 375.0
       }
      ],
      "razones": []
@@ -7147,8 +7313,8 @@
   },
   {
    "concepto": "Interes bancario",
-   "total": 0.24,
-   "n": 3,
+   "total": 0.25,
+   "n": 4,
    "por_mes": {
     "ene": 0.14,
     "feb": 0.09,
@@ -7160,7 +7326,7 @@
     "ago": 0.0,
     "sep": 0.0,
     "oct": 0.0,
-    "nov": 0.0,
+    "nov": 0.01,
     "dic": 0.0
    },
    "detalle": {
@@ -7193,15 +7359,25 @@
       }
      ],
      "razones": []
+    },
+    "nov": {
+     "movs": [
+      {
+       "fecha": "30/11/2026",
+       "desc": "INTERÉS BANCARIO",
+       "importe": 0.01
+      }
+     ],
+     "razones": []
     }
    }
   }
  ],
  "totales": {
-  "ingresos": 123415.32,
-  "costo_fijo": 95998.83,
-  "costo_variable": 13707.67,
-  "resultado": 8939.26,
-  "movimientos": 815
+  "ingresos": 126260.63,
+  "costo_fijo": 100687.49,
+  "costo_variable": 13754.94,
+  "resultado": 8094.64,
+  "movimientos": 836
  }
 }
