@@ -765,7 +765,7 @@
   "Financiero": 69.84,
   "Oficina": 19.59
  },
- "pagado_hoja": 2097.26,
+ "pagado_hoja": 2314.03,
  "pagos_por_mes": {
   "ene": 26.7,
   "feb": 29.25,
@@ -778,7 +778,7 @@
   "sep": 356.49,
   "oct": 30.0,
   "nov": 162.76,
-  "dic": 0.0
+  "dic": 216.77
  },
  "detalle_pagos": {
   "ene": [
@@ -898,9 +898,20 @@
     "importe": 132.76
    }
   ],
-  "dic": []
+  "dic": [
+   {
+    "fecha": "21/12/2026",
+    "desc": "PAGO TARJETA DE CREDITO MÍNIMO",
+    "importe": 30.0
+   },
+   {
+    "fecha": "24/12/2026",
+    "desc": "PAGO TARJETA DE CREDITO",
+    "importe": 186.77
+   }
+  ]
  },
- "diferencia": 22.96,
+ "diferencia": 239.73,
  "tarjeta": "Mastercard ····3129",
  "titular": "Rodriguez Ponce Ana Paula"
 }
