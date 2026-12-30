@@ -14142,5 +14142,21 @@
   "categoria": "Salida a FlexiAhorro",
   "detalle": "ENVIO A FLEXIAHORRO",
   "tipo_original": "https://drive.google.com/file/d/1FksQmnbiWSYAYuD9veZnhjGuK35dbcv1/view?usp=drivesdk"
+ },
+ {
+  "fecha": "30/12/2026",
+  "anio": 2026,
+  "mes_num": 12,
+  "mes": "dic",
+  "referencia": "01-00884",
+  "descripcion": "ARRIENDO FRIENDS GUIDES",
+  "ingreso": 70.0,
+  "egreso": 0.0,
+  "neto": 70.0,
+  "naturaleza": "OPERATIVO",
+  "grupo": "Otros ingresos",
+  "categoria": "Subarriendo oficina",
+  "detalle": "Friends Guides",
+  "tipo_original": "https://drive.google.com/file/d/1heA0l_oVVZXOBw2wQN_YQpxofQ3WiN5F/view?usp=drivesdk"
  }
 ]

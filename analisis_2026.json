@@ -159,15 +159,15 @@
   },
   {
    "mes": "dic",
-   "ingresos": 10602.53,
+   "ingresos": 10672.53,
    "pauta_cobrada": 1930.93,
    "pauta_pagada": 2250.21,
    "pauta_neta": 319.28,
    "costo_fijo": 9100.46,
    "costo_variable": 297.77,
    "costo_total": 9717.51,
-   "resultado": 885.02,
-   "margen_contribucion": 9985.48,
+   "resultado": 955.02,
+   "margen_contribucion": 10055.48,
    "margen_pct": 94.2
   }
  ],
@@ -366,7 +366,7 @@
    "sep": 185.0,
    "oct": 0.0,
    "nov": 115.01,
-   "dic": 115.0
+   "dic": 185.0
   },
   "Ingresos - Produccion": {
    "ene": 0.0,
@@ -7417,8 +7417,8 @@
   },
   {
    "concepto": "Subarriendo oficina · Friends Guides",
-   "total": 420.0,
-   "n": 6,
+   "total": 490.0,
+   "n": 7,
    "por_mes": {
     "ene": 0.0,
     "feb": 0.0,
@@ -7431,7 +7431,7 @@
     "sep": 70.0,
     "oct": 0.0,
     "nov": 0.0,
-    "dic": 0.0
+    "dic": 70.0
    },
    "detalle": {
     "abr": {
@@ -7483,6 +7483,16 @@
      "movs": [
       {
        "fecha": "06/09/2026",
+       "desc": "ARRIENDO FRIENDS GUIDES",
+       "importe": 70.0
+      }
+     ],
+     "razones": []
+    },
+    "dic": {
+     "movs": [
+      {
+       "fecha": "30/12/2026",
        "desc": "ARRIENDO FRIENDS GUIDES",
        "importe": 70.0
       }
@@ -7585,10 +7595,10 @@
   }
  ],
  "totales": {
-  "ingresos": 135898.86,
+  "ingresos": 135968.86,
   "costo_fijo": 105004.76,
   "costo_variable": 14005.44,
-  "resultado": 11799.82,
-  "movimientos": 884
+  "resultado": 11869.82,
+  "movimientos": 885
  }
 }
